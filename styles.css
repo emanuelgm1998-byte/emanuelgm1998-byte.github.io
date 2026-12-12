@@ -79,7 +79,7 @@ p { text-wrap: pretty; }
   display: inline-flex;
   align-items: center;
   gap: 14px;
-  color: var(--gold);
+  color: #c5a164;
   font: 400 2.85rem/1 UnifrakturMaguntia, "Old English Text MT", serif;
   letter-spacing: .01em;
 }
