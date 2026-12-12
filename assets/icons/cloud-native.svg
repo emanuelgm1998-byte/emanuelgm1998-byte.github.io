@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Cloud native">
+  <g fill="none" stroke="#FF9900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 5l16 9v20l-16 9-16-9V14l16-9z"/>
+    <circle cx="24" cy="24" r="5"/>
+    <path d="M24 5v14M40 14l-12 7M40 34l-12-7M24 43V29M8 34l12-7M8 14l12 7"/>
+  </g>
+</svg>
