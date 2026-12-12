@@ -4,7 +4,7 @@
 
 I work in **AWS architecture, cloud security and DevSecOps**. This portfolio presents seven projects, my education and my credentials in English and Spanish. You can inspect the four public projects and review the scope of the three private ones.
 
-## Selected projects
+## AWS Architecture Series
 
 | Project | Access | What you can evaluate |
 | --- | --- | --- |
@@ -15,6 +15,10 @@ I work in **AWS architecture, cloud security and DevSecOps**. This portfolio pre
 | Secure Cloud Foundation | Private | Network segmentation, permissions and auditing for one AWS account and Region. |
 | DevSecOps Platform | Private | Continuous integration checks and reusable GitHub Actions workflows. |
 | Container Platform | Private | Amazon ECS Fargate service configuration with private networking and release controls. |
+
+## Profile and website
+
+The [directory of all nine repositories](https://emanuelgm1998-byte.github.io/#repositories) includes the seven projects, the [engineering profile](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte) and the [Griffin AWS website source](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io).
 
 ## Education and certifications
 

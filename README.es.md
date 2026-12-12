@@ -4,7 +4,7 @@
 
 Presento mi trabajo en **arquitectura AWS, seguridad cloud y DevSecOps**. El sitio reúne siete proyectos, mi formación y mis credenciales en español e inglés. Puedes consultar los cuatro proyectos públicos y ver el alcance de los tres privados.
 
-## Proyectos de referencia
+## Serie de arquitectura AWS
 
 | Proyecto | Acceso | Qué puedes evaluar |
 | --- | --- | --- |
@@ -16,9 +16,13 @@ Presento mi trabajo en **arquitectura AWS, seguridad cloud y DevSecOps**. El sit
 | DevSecOps Platform | Privado | Verificaciones de integración continua y flujos reutilizables en GitHub Actions. |
 | Container Platform | Privado | Configuración de servicios en Amazon ECS Fargate con redes privadas y control de versiones. |
 
+## Perfil y sitio web
+
+El [directorio de los nueve repositorios](https://emanuelgm1998-byte.github.io/#repositories) reúne los siete proyectos, el [perfil técnico](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte) y el [código de Griffin AWS](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io).
+
 ## Formación y certificaciones
 
-Técnico de Nivel Superior en Administración Cloud por el Instituto Profesional Providencia (Chile), titulado con distinción.
+Técnico de Nivel Superior en Administración en la Nube por el Instituto Profesional Providencia (Chile), titulado con distinción.
 
 - [AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543)
 - [CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)

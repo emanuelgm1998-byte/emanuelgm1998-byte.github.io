@@ -8,8 +8,6 @@
   const menu = byId("menuToggle");
   const nav = byId("nav");
   const feedback = byId("feedback");
-  const year = byId("year");
-  if (year) year.textContent = new Date().getFullYear();
 
   // Keep the English source intact when switching languages repeatedly.
   const translations = [];

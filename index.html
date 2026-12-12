@@ -27,8 +27,8 @@
 
   <link rel="icon" href="assets/griffin.png">
   <link rel="preload" as="font" type="font/ttf" href="assets/UnifrakturMaguntia-Book.ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=5">
-  <script src="script.js?v=3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="script.js?v=6" defer></script>
 
   <script type="application/ld+json">
   {
@@ -145,7 +145,10 @@
     <section class="section projects" id="portafolio">
       <div class="wrap">
         <p class="eyebrow" data-es="Ejemplos técnicos">Engineering examples</p>
-        <h2 data-es="Proyectos de referencia">Reference projects</h2>
+        <div class="repo-head">
+          <h2 data-es="Proyectos de referencia">Reference projects</h2>
+          <a href="#repositories"><span data-es="Ver los 9 repositorios">View all 9 repositories</span> ↓</a>
+        </div>
         <div class="tabs" role="tablist" aria-label="Public projects" data-es-aria-label="Proyectos públicos" hidden>
           <button id="tab-0" role="tab" type="button" aria-controls="case-0" data-es="Seguridad">Security</button>
           <button id="tab-1" role="tab" type="button" aria-controls="case-1" data-es="Costos">Costs</button>
@@ -218,56 +221,65 @@
         </article>
         <section class="directory" id="repositories" aria-labelledby="repo-heading">
           <p class="eyebrow">GitHub</p>
-          <h3 id="repo-heading" data-es="Todos los repositorios">All repositories</h3>
-          <ul>
+          <div class="repo-head">
+            <h3 id="repo-heading" data-es="9 repositorios">9 repositories</h3>
+            <span data-es="6 públicos · 3 privados">6 public · 3 private</span>
+          </div>
+          <h4 id="aws-series" data-es="Serie de arquitectura AWS">AWS Architecture Series</h4>
+          <ol aria-labelledby="aws-series">
             <li>
               <div><strong>Secure Cloud Foundation</strong><code>aws-secure-cloud-foundation</code></div>
-              <p data-es="Segmentación de red, permisos IAM y auditoría con Terraform.">Network segmentation, IAM and audit controls in Terraform.</p>
-              <span class="restricted" data-es="Privado">Private</span>
+              <p><span data-es="Define los límites de red, los permisos y la auditoría de una cuenta AWS.">Set network boundaries, define access and record activity in one AWS account.</span><small>HCL · Terraform · IAM</small></p>
+              <span class="restricted"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="8" width="13" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg><span data-es="Privado">Private</span></span>
             </li>
             <li>
               <div><strong>DevSecOps Platform</strong><code>aws-devsecops-platform</code></div>
-              <p data-es="Controles automáticos para cambios de infraestructura y software.">Automated checks for infrastructure changes and software releases.</p>
-              <span class="restricted" data-es="Privado">Private</span>
+              <p><span data-es="Aplica los mismos controles de seguridad en cada repositorio antes de desplegar.">Run the same security checks across repositories before releasing changes.</span><small>Python · GitHub Actions · Terraform</small></p>
+              <span class="restricted"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="8" width="13" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg><span data-es="Privado">Private</span></span>
             </li>
             <li>
               <div><strong>Container Platform</strong><code>aws-container-platform</code></div>
-              <p data-es="Redes privadas y escalado de contenedores en Amazon ECS Fargate.">Private networking and container scaling with Amazon ECS Fargate.</p>
-              <span class="restricted" data-es="Privado">Private</span>
+              <p><span data-es="Planifica cómo ejecutar y escalar servicios en contenedores dentro de una red privada.">Plan how to run and scale containerized services on a private network.</span><small>Python · Amazon ECS · Fargate</small></p>
+              <span class="restricted"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="8" width="13" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg><span data-es="Privado">Private</span></span>
             </li>
             <li>
               <div><strong>Serverless SaaS Architecture</strong><code>aws-serverless-saas-platform</code></div>
-              <p data-es="Diseño de referencia para separar los datos de cada cliente.">Reference design for keeping customer data separate.</p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" target="_blank" rel="noopener" aria-label="Open aws-serverless-saas-platform on GitHub" data-es-aria-label="Abrir aws-serverless-saas-platform en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+              <p><span data-es="Revisa un diseño SaaS para aislar datos por cliente y procesar tareas en segundo plano.">Review a SaaS design that isolates customer data and handles background jobs.</span><small>Python · Lambda · Cognito</small></p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" target="_blank" rel="noopener" aria-label="Open aws-serverless-saas-platform on GitHub" data-es-aria-label="Abrir aws-serverless-saas-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
             </li>
             <li>
               <div><strong>Cloud Security &amp; CSPM</strong><code>aws-cloud-security-platform</code></div>
-              <p data-es="Prioriza hallazgos y simula respuestas en un panel local.">Prioritize findings and simulate responses in a local dashboard.</p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" target="_blank" rel="noopener" aria-label="Open aws-cloud-security-platform on GitHub" data-es-aria-label="Abrir aws-cloud-security-platform en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+              <p><span data-es="Prioriza hallazgos de seguridad y simula una respuesta con datos de ejemplo.">Prioritize security findings and simulate a response with sample data.</span><small>Python · React · Terraform</small></p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" target="_blank" rel="noopener" aria-label="Open aws-cloud-security-platform on GitHub" data-es-aria-label="Abrir aws-cloud-security-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
             </li>
             <li>
               <div><strong>Intelligent FinOps</strong><code>aws-intelligent-finops</code></div>
-              <p data-es="Compara costos estimados antes de aplicar cambios en Terraform.">Compare estimated costs before applying Terraform changes.</p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" target="_blank" rel="noopener" aria-label="Open aws-intelligent-finops on GitHub" data-es-aria-label="Abrir aws-intelligent-finops en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+              <p><span data-es="Compara escenarios de costo y revisa los cambios propuestos antes de aplicarlos.">Compare cost scenarios and inspect proposed changes before applying them.</span><small>Python · React · Terraform</small></p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" target="_blank" rel="noopener" aria-label="Open aws-intelligent-finops on GitHub" data-es-aria-label="Abrir aws-intelligent-finops en GitHub"><span data-es="Público">Public</span> ↗</a>
             </li>
             <li>
               <div><strong>AI Business Automation</strong><code>aws-ai-business-automation</code></div>
-              <p data-es="Explora un flujo de ventas simulado con aprobación humana.">Explore a simulated sales workflow with human approval.</p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" target="_blank" rel="noopener" aria-label="Open aws-ai-business-automation on GitHub" data-es-aria-label="Abrir aws-ai-business-automation en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+              <p><span data-es="Sigue una consulta comercial desde su registro hasta la aprobación humana y el envío simulado.">Follow a sales inquiry from first contact to human approval and simulated delivery.</span><small>Python · SQLite · Sales Kit v0.2</small></p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" target="_blank" rel="noopener" aria-label="Open aws-ai-business-automation on GitHub" data-es-aria-label="Abrir aws-ai-business-automation en GitHub"><span data-es="Público">Public</span> ↗</a>
             </li>
+          </ol>
+          <h4 id="profile-site" data-es="Perfil y sitio web">Profile and website</h4>
+          <ul aria-labelledby="profile-site">
             <li>
-              <div><strong>Engineering profile</strong><code>emanuelgm1998-byte</code></div>
-              <p data-es="Consulta la serie de arquitectura y su documentación técnica.">Explore the architecture series and technical documentation.</p>
-              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+              <div><strong data-es="Perfil de ingeniería">Engineering profile</strong><code>emanuelgm1998-byte</code></div>
+              <p><span data-es="Explora la serie de arquitectura y su documentación bilingüe.">Explore the architecture series and its bilingual documentation.</span><small>Markdown · GitHub</small></p>
+              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte en GitHub"><span data-es="Público">Public</span> ↗</a>
             </li>
             <li>
               <div><strong>Griffin AWS</strong><code>emanuelgm1998-byte.github.io</code></div>
-              <p data-es="Código fuente y contenido bilingüe de este sitio.">Source code and bilingual content for this website.</p>
-              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte.github.io on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte.github.io en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+              <p><span data-es="Consulta el código fuente y el contenido bilingüe de la web de Griffin AWS.">Review the source code and bilingual content of the Griffin AWS site.</span><small>HTML · CSS · JavaScript</small></p>
+              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte.github.io on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte.github.io en GitHub"><span data-es="Público">Public</span> ↗</a>
             </li>
           </ul>
-          <p data-es="Los tres proyectos privados están pendientes de validación en AWS. Puedes solicitar una presentación por correo.">The three private projects are pending validation on AWS. Email me for a guided walkthrough.</p>
-          <a class="project-link" href="mailto:emanuelgm1998@gmail.com"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Solicitar presentación">Request a walkthrough</span></a>
+          <aside class="walkthrough">
+            <p data-es="¿Te interesa alguno de los tres proyectos privados? Pide una presentación de la arquitectura y las pruebas pendientes en AWS.">Interested in a private project? Request a walkthrough of the design and the tests still needed on AWS.</p>
+            <a class="project-link" href="mailto:emanuelgm1998@gmail.com"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Solicitar presentación">Request a walkthrough</span></a>
+          </aside>
         </section>
       </div>
     </section>
@@ -279,7 +291,11 @@
             <p class="eyebrow" data-es="Tu consultor">Your consultant</p>
             <h2 data-es="Emanuel González Michea">Emanuel González Michea</h2>
             <p data-es="En Griffin AWS trabajas directamente conmigo desde la primera revisión de arquitectura hasta la entrega. Desde Chile ayudo a equipos de ingeniería a diseñar y operar infraestructura cloud de forma remota.">At Griffin AWS, you work directly with me from the first architecture review to the handover. I help engineering teams design and operate cloud infrastructure remotely from Chile.</p>
-            <p data-es="Me titulé con distinción como Técnico de Nivel Superior en Administración Cloud en el Instituto Profesional Providencia.">I graduated with distinction from Instituto Profesional Providencia with a Higher Technical Degree in Cloud Administration.</p>
+            <div class="degree">
+              <h3 data-es="Técnico de Nivel Superior en Administración en la Nube">Higher Technical Degree in Cloud Administration</h3>
+              <p>Instituto Profesional Providencia · Chile</p>
+              <span data-es="Titulado con distinción">Graduated with distinction</span>
+            </div>
           </div>
           <div class="credentials" id="credenciales">
           <h3 data-es="Formación complementaria y afiliaciones">Additional training and memberships</h3>
@@ -351,8 +367,7 @@
 
   <footer>
     <div class="wrap">
-      <p>© <span id="year">2026</span> Griffin AWS · Emanuel González Michea</p>
-      <a href="#top" id="toTop"><span data-es="Volver al inicio">Back to top</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+      <a href="#top" id="toTop" aria-label="EGM — Back to top" data-es-aria-label="EGM — Volver al inicio">EGM</a>
     </div>
   </footer>
 
