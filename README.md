@@ -2,7 +2,7 @@
 
 [View the site](https://emanuelgm1998-byte.github.io/) · [Leer en español](README.es.md)
 
-I work in **AWS architecture, cloud security and DevSecOps**. This portfolio presents seven projects, my education and my credentials in English and Spanish. You can inspect the four public projects and review the scope of the three private ones.
+I work in **AWS architecture, cloud security and DevSecOps**. This portfolio presents seven projects, my education and my credentials in English and Spanish. All nine repositories are public.
 
 ## AWS Architecture Series
 
@@ -12,9 +12,9 @@ I work in **AWS architecture, cloud security and DevSecOps**. This portfolio pre
 | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Public | Finding prioritization, control coverage and simulated response in a custom local dashboard. |
 | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Public | Cost estimates with explicit assumptions and proposed Terraform changes for review. |
 | [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Public | A local sales workflow with consent, human approval and simulated delivery in Sales Kit v0.2. |
-| Secure Cloud Foundation | Private | Network segmentation, permissions and auditing for one AWS account and Region. |
-| DevSecOps Platform | Private | Continuous integration checks and reusable GitHub Actions workflows. |
-| Container Platform | Private | Amazon ECS Fargate service configuration with private networking and release controls. |
+| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Public | Network segmentation, permissions and auditing for one AWS account and Region. |
+| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Public | Continuous integration checks and reusable GitHub Actions workflows. |
+| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Public | Amazon ECS Fargate service configuration with private networking and release controls. |
 
 ## Profile and website
 

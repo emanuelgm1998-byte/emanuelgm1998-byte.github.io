@@ -287,7 +287,7 @@ html:has(#viewer[open]) { overflow: hidden; }
 .directory code { display: block; color: var(--slate); font-size: .82rem; overflow-wrap: anywhere; }
 .directory li p { color: var(--slate); font-size: .97rem; }
 .directory small { display: block; font-weight: 500; color: #94b4d2; margin-top: 4px; font-size: .85rem; }
-.directory li > a, .restricted {
+.directory li > a {
   display: inline-flex;
   justify-content: end;
   align-items: center;
@@ -297,7 +297,6 @@ html:has(#viewer[open]) { overflow: hidden; }
   font-weight: 600;
   padding-block: 10px;
 }
-.restricted { color: var(--slate); }
 .walkthrough { margin-top: 32px; padding: 20px 25px; border-left: 2px solid var(--gold); background: var(--night); }
 .walkthrough p { color: var(--slate); flex: 1 1 460px; max-width: 660px; }
 .directory .walkthrough a { margin: 0; }
@@ -341,8 +340,9 @@ details[open] summary::after { content: "−"; }
 #copy:hover { background: #ffffff12; }
 #feedback { display: block; margin-top: 14px; font-size: .9rem; min-height: 1.6em; }
 footer { background: var(--night); color: var(--light); font-size: .91rem; }
-footer .wrap { text-align: center; border-top: 1px solid var(--rule); padding-block: 16px; }
-footer #toTop { display: inline-block; font-size: 1rem; font-weight: 650; letter-spacing: .17em; padding: 10px; }
+footer .wrap { text-align: left; border-top: 1px solid var(--rule); padding-block: 16px; }
+footer #toTop { display: inline-block; color: #c5a164; font: 400 2rem/1 UnifrakturMaguntia, "Old English Text MT", serif; padding-block: 8px; }
+footer #toTop sup { font: 600 .8rem/1 "Segoe UI", sans-serif; vertical-align: top; margin-left: 4px; }
 #toTop:hover { color: var(--gold); }
 .notfound { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 60px 20px; }
 .notfound .lang-toggle { position: absolute; top: 22px; right: 24px; }

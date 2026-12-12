@@ -2,7 +2,7 @@
 
 [Ver el sitio](https://emanuelgm1998-byte.github.io/) · [Read in English](README.md)
 
-Presento mi trabajo en **arquitectura AWS, seguridad cloud y DevSecOps**. El sitio reúne siete proyectos, mi formación y mis credenciales en español e inglés. Puedes consultar los cuatro proyectos públicos y ver el alcance de los tres privados.
+Presento mi trabajo en **arquitectura AWS, seguridad cloud y DevSecOps**. El sitio reúne siete proyectos, mi formación y mis credenciales en español e inglés. Los nueve repositorios son públicos.
 
 ## Serie de arquitectura AWS
 
@@ -12,9 +12,9 @@ Presento mi trabajo en **arquitectura AWS, seguridad cloud y DevSecOps**. El sit
 | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Público | Priorización de hallazgos, cobertura de controles y simulación de respuestas en un panel local propio. |
 | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Público | Estimaciones de costos con supuestos explícitos y propuestas de cambios en Terraform para revisión. |
 | [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Público | Flujo local de ventas con consentimiento, aprobación humana y entrega simulada en Sales Kit v0.2. |
-| Secure Cloud Foundation | Privado | Diseño de redes segmentadas, permisos y auditoría para una cuenta y región de AWS. |
-| DevSecOps Platform | Privado | Verificaciones de integración continua y flujos reutilizables en GitHub Actions. |
-| Container Platform | Privado | Configuración de servicios en Amazon ECS Fargate con redes privadas y control de versiones. |
+| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation/blob/main/README.es.md) | Público | Diseño de redes segmentadas, permisos y auditoría para una cuenta y región de AWS. |
+| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform/blob/main/README.es.md) | Público | Verificaciones de integración continua y flujos reutilizables en GitHub Actions. |
+| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform/blob/main/README.es.md) | Público | Configuración de servicios en Amazon ECS Fargate con redes privadas y control de versiones. |
 
 ## Perfil y sitio web
 
