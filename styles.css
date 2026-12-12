@@ -70,19 +70,20 @@ p { text-wrap: pretty; }
 .nav-wrap, #nav, .nav-actions { display: flex; align-items: center; }
 .nav-wrap { min-height: 76px; gap: 38px; }
 @font-face {
-  font-family: UnifrakturCook;
-  src: url("assets/UnifrakturCook-Bold.ttf") format("truetype");
-  font-weight: 700;
+  font-family: UnifrakturMaguntia;
+  src: url("assets/UnifrakturMaguntia-Book.ttf") format("truetype");
+  font-weight: 400;
   font-display: swap;
 }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   color: var(--gold);
-  font: 700 2.85rem/1 UnifrakturCook, "Old English Text MT", serif;
+  font: 400 2.85rem/1 UnifrakturMaguntia, "Old English Text MT", serif;
+  letter-spacing: .01em;
 }
-.brand img { width: 56px; margin-top: 6px; }
+.brand img { width: 46px; }
 .nav-actions { order: 1; gap: 14px; }
 #nav { margin-left: auto; gap: clamp(20px, 2.8vw, 42px); }
 #nav a { color: #d2deea; font-weight: 500; font-size: .97rem; padding-block: 12px; }
@@ -144,7 +145,7 @@ p { text-wrap: pretty; }
 .secondary:hover { border-color: var(--gold); color: var(--gold); }
 /* Credentials */
 .hero-art { position: relative; }
-.aws-mark { position: absolute; width: 13%; right: 3%; bottom: 17%; }
+.aws-mark { position: absolute; width: 10.7%; right: 4%; bottom: 18%; }
 h1 em { display: block; font-style: normal; color: var(--gold); }
 :lang(es) .hero-copy h1 { font-size: clamp(2rem, 4.85vw, 4rem); }
 .lang-toggle { padding-inline: 13px; letter-spacing: 0; }
@@ -170,7 +171,7 @@ h1 em { display: block; font-style: normal; color: var(--gold); }
   .hero-copy .btn { width: min(100%, 315px); }
   .hero-copy .secondary { border: 0; padding-block: 4px; }
   :lang(es) .hero-copy h1 { font-size: 9.2vw; }
-  .hero-art .aws-mark { width: 24%; right: -6%; }
+  .hero-art .aws-mark { width: 20%; right: -4%; }
 }
 /* Practice */
 .columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 62px); }
@@ -363,7 +364,7 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
 @media (max-width: 720px) {
   :root { --gutter: max(18px, 5.7vw); }
   .brand { font-size: clamp(1.85rem, 8.8vw, 2.4rem); gap: 10px; }
-  .brand img { width: clamp(36px, 11vw, 48px); }
+  .brand img { width: clamp(30px, 9vw, 40px); }
   .intro { display: flex; flex-direction: column; padding: 16px 0 35px; text-align: center; }
   .hero { background: radial-gradient(ellipse 94% 60% at 50% 15%, #101c29, transparent), var(--night); }
   .hero-art { width: clamp(166px, 48vw, 204px); }
