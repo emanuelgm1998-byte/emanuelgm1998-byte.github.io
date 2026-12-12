@@ -36,7 +36,7 @@ From the repository root, start the server with Python 3 and open [localhost:808
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-GitHub Pages serves the root of the `main` branch. The site uses HTML, CSS and JavaScript without a build step. Both languages are maintained in `index.html`. Brand assets include `assets/griffin.png` and `assets/blueprint.svg`. The four WebP images for the public projects are in `assets/projects/`.
+GitHub Pages serves the root of the `main` branch. The site uses HTML, CSS and JavaScript without a build step. Both languages are maintained in `index.html`. Brand assets include `assets/griffin.png` and `assets/aws-logo.svg`. The four WebP images for the public projects are in `assets/projects/`.
 
 ## Contact
 

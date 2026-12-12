@@ -36,7 +36,7 @@ Desde la raíz del repositorio, ejecuta el servidor con Python 3 y abre [localho
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-GitHub Pages publica la raíz de la rama `main`. El sitio usa HTML, CSS y JavaScript sin compilación. Los textos bilingües están en `index.html`. La identidad visual incluye `assets/griffin.png` y `assets/blueprint.svg`. Las cuatro imágenes WebP de los proyectos públicos se encuentran en `assets/projects/`.
+GitHub Pages publica la raíz de la rama `main`. El sitio usa HTML, CSS y JavaScript sin compilación. Los textos bilingües están en `index.html`. La identidad visual incluye `assets/griffin.png` y `assets/aws-logo.svg`. Las cuatro imágenes WebP de los proyectos públicos se encuentran en `assets/projects/`.
 
 ## Contacto
 
