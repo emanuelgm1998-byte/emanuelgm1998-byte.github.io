@@ -52,7 +52,7 @@
     });
 
     var meta = META[lang] || META.es;
-    document.title = meta.title;
+    if (!document.body.classList.contains("notfound")) document.title = meta.title;
     var description = document.querySelector('meta[name="description"]');
     if (description) description.setAttribute("content", meta.description);
     var ogTitle = document.querySelector('meta[property="og:title"]');
