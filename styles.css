@@ -193,8 +193,8 @@ img { max-width: 100%; height: auto; display: block; }
     radial-gradient(1px 1px at 70px 195px, rgba(255, 255, 255, 0.32) 50%, transparent 51%),
     radial-gradient(1.2px 1.2px at 205px 65px, rgba(255, 255, 255, 0.45) 50%, transparent 51%);
   background-size: 240px 240px, 240px 240px, 240px 240px, 240px 240px, 240px 240px;
-  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
-  mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 40%, #000 68%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 40%, #000 68%, #000 100%);
   opacity: 0.85;
 }
 .hero::after {
@@ -643,6 +643,7 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .menu-toggle { display: block; margin-left: auto; }
+  .hero::before { display: none; }
   .nav {
     position: fixed;
     top: 74px;
