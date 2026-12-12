@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" fill="none">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse" x="13" y="9">
+      <path d="M26 0H0V26" stroke="#98b2d5" stroke-opacity=".19"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".4" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="field"><ellipse cx="260" cy="230" rx="260" ry="230" fill="url(#fade)"/></mask>
+    <g id="quadrant">
+      <path d="M260 14v42m0 12v10M40 230h41m10 0h15M104 74l40 40" stroke="#d6e5ff" opacity=".46"/>
+      <path d="M260 35a195 195 0 0 0-195 195" stroke="#a2bddd" opacity=".26"/>
+      <circle cx="260" cy="35" r="3" fill="#e8c67b"/>
+      <circle cx="122" cy="92" r="3.5" fill="#0d1b2e" stroke="#e8c67b"/>
+      <path d="M61 68V56h12" stroke="#abbfdb" opacity=".55"/>
+    </g>
+  </defs>
+  <path d="M0 0H520V460H0Z" fill="url(#grid)" mask="url(#field)"/>
+  <g stroke="#dcb46b">
+    <circle cx="260" cy="230" r="172" opacity=".32"/>
+    <circle cx="260" cy="230" r="164" opacity=".55" stroke-width="7" stroke-dasharray="1 7.05"/>
+    <circle cx="260" cy="230" r="144" opacity=".32" stroke-dasharray="2 6"/>
+  </g>
+  <use href="#quadrant"/>
+  <use href="#quadrant" transform="rotate(180 260 230)"/>
+  <use href="#quadrant" transform="translate(520 0) scale(-1 1)"/>
+  <use href="#quadrant" transform="translate(0 460) scale(1 -1)"/>
+  <g stroke="#99acc6" opacity=".55">
+    <path d="M0 147h58l23 23h24M10 158h42l24 24h25M520 313h-58l-23-23h-24M510 302h-42l-24-24h-25"/>
+    <circle cx="105" cy="170" r="3"/><circle cx="415" cy="290" r="3"/>
+  </g>
+</svg>
