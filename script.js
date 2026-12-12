@@ -11,13 +11,13 @@
   const year = byId("year");
   if (year) year.textContent = new Date().getFullYear();
 
-  // Keep the Spanish source intact when switching languages repeatedly.
+  // Keep the English source intact when switching languages repeatedly.
   const translations = [];
   for (const attr of ["text", "aria-label", "alt", "href"]) {
-    const key = attr === "text" ? "data-en" : "data-en-" + attr;
+    const key = attr === "text" ? "data-es" : "data-es-" + attr;
     for (const node of document.querySelectorAll("[" + key + "]")) {
-      const es = attr === "text" ? node.textContent : node.getAttribute(attr);
-      const en = node.getAttribute(key);
+      const en = attr === "text" ? node.textContent : node.getAttribute(attr);
+      const es = node.getAttribute(key);
       translations.push(english => {
         const value = english ? en : es;
         if (attr === "text") node.textContent = value;
@@ -26,35 +26,34 @@
     }
   }
 
-  const esTitle = document.title;
-  const esDescription = document.querySelector('meta[name="description"]')?.content;
+  const enTitle = document.title;
+  const enDescription = document.querySelector('meta[name="description"]')?.content;
   function setLanguage(language) {
     const english = language === "en";
     root.lang = language;
     translations.forEach(translate => translate(english));
     toggle.hidden = false;
     toggle.lang = english ? "es" : "en";
-    toggle.querySelector("span").textContent = english ? "ES" : "EN";
+    toggle.querySelector("span").textContent = english ? "Español" : "English";
     toggle.setAttribute("aria-label", english ? "Cambiar a español" : "Switch to English");
     if (feedback) feedback.textContent = "";
     if (menu) setMenu(false);
-    if (!esDescription) return;
-    document.title = english ? "Emanuel González | AWS architecture and cloud security" : esTitle;
-    const description = english
-      ? "Independent AWS architecture, cloud security and DevSecOps consultant. Explore my projects, expertise and credentials. Chile · Remote."
-      : esDescription;
+    if (!enDescription) return;
+    document.title = english ? enTitle : "Griffin AWS | Arquitectura, seguridad cloud y DevSecOps";
+    const description = english ? enDescription
+      : "Consultoría independiente en AWS con Emanuel González Michea. Compara costos, prioriza riesgos y automatiza despliegues.";
     for (const tag of document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')) tag.content = description;
     for (const tag of document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')) tag.content = document.title;
     document.querySelector('meta[property="og:locale"]').content = english ? "en_US" : "es_CL";
   }
-  let initialLanguage = "es";
+  let initialLanguage = "en";
   try {
-    if (localStorage.getItem("eg-lang") === "en") initialLanguage = "en";
+    if (localStorage.getItem("griffin-language") === "es") initialLanguage = "es";
   } catch { /* Preferences are optional. */ }
   setLanguage(initialLanguage);
   toggle.addEventListener("click", () => {
     setLanguage(root.lang === "en" ? "es" : "en");
-    try { localStorage.setItem("eg-lang", root.lang); } catch { /* Private browsing. */ }
+    try { localStorage.setItem("griffin-language", root.lang); } catch { /* Private browsing. */ }
   });
 
   function setMenu(open) {

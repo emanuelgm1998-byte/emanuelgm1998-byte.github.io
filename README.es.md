@@ -1,4 +1,4 @@
-# Emanuel González — Portafolio AWS
+# Griffin AWS — Consultoría cloud independiente
 
 [Ver el sitio](https://emanuelgm1998-byte.github.io/) · [Read in English](README.md)
 
