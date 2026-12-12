@@ -26,7 +26,8 @@
   <meta name="twitter:image:alt" content="Griffin AWS — Independent cloud consulting by Emanuel González Michea">
 
   <link rel="icon" href="assets/griffin.png">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="preload" as="font" type="font/ttf" href="assets/UnifrakturCook-Bold.ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=4">
   <script src="script.js?v=3" defer></script>
 
   <script type="application/ld+json">
@@ -74,7 +75,7 @@
   <a class="skip-link" href="#main" data-es="Saltar al contenido">Skip to content</a>
   <header class="site-header" id="header">
     <div class="wrap nav-wrap">
-      <a class="brand" href="#top" aria-label="Griffin AWS, home" data-es-aria-label="Griffin AWS, inicio">Griffin <span>AWS</span></a>
+      <a class="brand" href="#top" aria-label="Griffin AWS, home" data-es-aria-label="Griffin AWS, inicio">Griffin <img src="assets/aws-logo.svg" width="56" height="35" alt="AWS"></a>
       <div class="nav-actions">
         <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar a español" lang="es" hidden><span>Español</span></button>
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" hidden>
@@ -84,6 +85,7 @@
       <nav id="nav" aria-label="Main navigation" data-es-aria-label="Navegación principal">
         <a href="#especialidades" data-es="Servicios">Services</a>
         <a href="#portafolio" data-es="Proyectos">Projects</a>
+        <a href="#repositories" data-es="Repositorios">Repositories</a>
         <a href="#sobre-mi" data-es="Consultor">Consultant</a>
         <a href="#contacto" data-es="Contacto">Get in touch</a>
       </nav>
@@ -96,7 +98,7 @@
         <div class="intro">
           <div class="hero-art" aria-hidden="true">
             <img src="assets/griffin.png" width="241" height="235" alt="">
-            <img class="aws-mark" src="assets/aws.png" width="179" height="109" alt="">
+            <img class="aws-mark" src="assets/aws-logo.svg" width="56" height="35" alt="">
           </div>
           <div class="hero-copy">
             <p class="eyebrow" data-es="Consultoría cloud independiente">Independent cloud consulting</p>
@@ -108,7 +110,7 @@
             </div>
           </div>
         </div>
-        <div class="trust">
+        <div class="trust" id="certificaciones">
           <div><strong>Emanuel González Michea</strong><span data-es="Consultor cloud · Chile · Remoto">Cloud consultant · Chile · Remote</span></div>
           <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" target="_blank" rel="noopener"><img width="78" height="78" src="assets/certifications/aws-developer-associate.png" alt=""><span>AWS Certified<br>Developer – Associate</span></a>
           <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce" target="_blank" rel="noopener"><img width="78" height="78" src="assets/certifications/comptia-security-plus.png" alt=""><span>CompTIA<br>Security+ ce</span></a>
@@ -214,16 +216,59 @@
             <figcaption data-es="Informe de una simulación local.">Report from a local simulation.</figcaption>
           </figure>
         </article>
-        <details class="private">
-          <summary data-es="Tres proyectos privados de infraestructura">Three private infrastructure projects</summary>
-          <div class="columns">
-            <article><h3>Secure Cloud Foundation</h3><p data-es="Redes segmentadas, permisos y auditoría con Terraform para una cuenta de AWS.">Segmented networks, permissions and auditing with Terraform for an AWS account.</p></article>
-            <article><h3>DevSecOps Platform</h3><p data-es="Controles de integración continua para validar cambios desde Python y GitHub Actions.">Continuous integration checks for reviewing changes with Python and GitHub Actions.</p></article>
-            <article><h3>Container Platform</h3><p data-es="Diseño de servicios en Amazon ECS Fargate con red privada y escalado de contenedores.">Service design for Amazon ECS Fargate with private networking and container scaling.</p></article>
-          </div>
-          <p data-es="Estos proyectos requieren validación en AWS. Puedes solicitar una presentación guiada por correo.">These projects still require validation in AWS. Email me for a guided walkthrough.</p>
+        <section class="directory" id="repositories" aria-labelledby="repo-heading">
+          <p class="eyebrow">GitHub</p>
+          <h3 id="repo-heading" data-es="Todos los repositorios">All repositories</h3>
+          <ul>
+            <li>
+              <div><strong>Secure Cloud Foundation</strong><code>aws-secure-cloud-foundation</code></div>
+              <p data-es="Segmentación de red, permisos IAM y auditoría con Terraform.">Network segmentation, IAM and audit controls in Terraform.</p>
+              <span class="restricted" data-es="Privado">Private</span>
+            </li>
+            <li>
+              <div><strong>DevSecOps Platform</strong><code>aws-devsecops-platform</code></div>
+              <p data-es="Controles automáticos para cambios de infraestructura y software.">Automated checks for infrastructure changes and software releases.</p>
+              <span class="restricted" data-es="Privado">Private</span>
+            </li>
+            <li>
+              <div><strong>Container Platform</strong><code>aws-container-platform</code></div>
+              <p data-es="Redes privadas y escalado de contenedores en Amazon ECS Fargate.">Private networking and container scaling with Amazon ECS Fargate.</p>
+              <span class="restricted" data-es="Privado">Private</span>
+            </li>
+            <li>
+              <div><strong>Serverless SaaS Architecture</strong><code>aws-serverless-saas-platform</code></div>
+              <p data-es="Diseño de referencia para separar los datos de cada cliente.">Reference design for keeping customer data separate.</p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" target="_blank" rel="noopener" aria-label="Open aws-serverless-saas-platform on GitHub" data-es-aria-label="Abrir aws-serverless-saas-platform en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+            </li>
+            <li>
+              <div><strong>Cloud Security &amp; CSPM</strong><code>aws-cloud-security-platform</code></div>
+              <p data-es="Prioriza hallazgos y simula respuestas en un panel local.">Prioritize findings and simulate responses in a local dashboard.</p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" target="_blank" rel="noopener" aria-label="Open aws-cloud-security-platform on GitHub" data-es-aria-label="Abrir aws-cloud-security-platform en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+            </li>
+            <li>
+              <div><strong>Intelligent FinOps</strong><code>aws-intelligent-finops</code></div>
+              <p data-es="Compara costos estimados antes de aplicar cambios en Terraform.">Compare estimated costs before applying Terraform changes.</p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" target="_blank" rel="noopener" aria-label="Open aws-intelligent-finops on GitHub" data-es-aria-label="Abrir aws-intelligent-finops en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+            </li>
+            <li>
+              <div><strong>AI Business Automation</strong><code>aws-ai-business-automation</code></div>
+              <p data-es="Explora un flujo de ventas simulado con aprobación humana.">Explore a simulated sales workflow with human approval.</p>
+              <a href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" target="_blank" rel="noopener" aria-label="Open aws-ai-business-automation on GitHub" data-es-aria-label="Abrir aws-ai-business-automation en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+            </li>
+            <li>
+              <div><strong>Engineering profile</strong><code>emanuelgm1998-byte</code></div>
+              <p data-es="Consulta la serie de arquitectura y su documentación técnica.">Explore the architecture series and technical documentation.</p>
+              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+            </li>
+            <li>
+              <div><strong>Griffin AWS</strong><code>emanuelgm1998-byte.github.io</code></div>
+              <p data-es="Código fuente y contenido bilingüe de este sitio.">Source code and bilingual content for this website.</p>
+              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte.github.io on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte.github.io en GitHub"><span data-es="Ver código">View source</span> ↗</a>
+            </li>
+          </ul>
+          <p data-es="Los tres proyectos privados están pendientes de validación en AWS. Puedes solicitar una presentación por correo.">The three private projects are pending validation on AWS. Email me for a guided walkthrough.</p>
           <a class="project-link" href="mailto:emanuelgm1998@gmail.com"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Solicitar presentación">Request a walkthrough</span></a>
-        </details>
+        </section>
       </div>
     </section>
 
@@ -236,19 +281,7 @@
             <p data-es="En Griffin AWS trabajas directamente conmigo desde la primera revisión de arquitectura hasta la entrega. Desde Chile ayudo a equipos de ingeniería a diseñar y operar infraestructura cloud de forma remota.">At Griffin AWS, you work directly with me from the first architecture review to the handover. I help engineering teams design and operate cloud infrastructure remotely from Chile.</p>
             <p data-es="Me titulé con distinción como Técnico de Nivel Superior en Administración Cloud en el Instituto Profesional Providencia.">I graduated with distinction from Instituto Profesional Providencia with a Higher Technical Degree in Cloud Administration.</p>
           </div>
-          <div id="certificaciones">
-            <h3 data-es="Certificaciones profesionales">Professional certifications</h3>
-            <a class="cert" href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" target="_blank" rel="noopener">
-              <img src="assets/certifications/aws-developer-associate.png" alt="" width="84" height="84" loading="lazy">
-              <span>AWS Certified Developer – Associate<small data-es="Verificar en Credly">Verify on Credly</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
-            </a>
-            <a class="cert" href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce" target="_blank" rel="noopener">
-              <img src="assets/certifications/comptia-security-plus.png" alt="" width="84" height="84" loading="lazy">
-              <span>CompTIA Security+ ce<small data-es="Verificar en Credly">Verify on Credly</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="credentials" id="credenciales">
+          <div class="credentials" id="credenciales">
           <h3 data-es="Formación complementaria y afiliaciones">Additional training and memberships</h3>
         <details>
           <summary><strong>The Linux Foundation</strong> — <span data-es="14 cursos completados">14 course completions</span></summary>
@@ -297,6 +330,7 @@
             <li data-es="ISC2 Candidate — candidatura sin certificación profesional asociada.">ISC2 Candidate — reflects candidacy status and is not an ISC2 certification.</li>
           </ul>
         </details>
+        </div>
         </div>
       </div>
     </section>
