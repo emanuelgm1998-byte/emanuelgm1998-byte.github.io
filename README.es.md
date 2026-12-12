@@ -153,7 +153,7 @@ Los repositorios privados se comparten como demos guiadas bajo solicitud. Se exc
 - Portafolio en vivo: **https://emanuelgm1998-byte.github.io/**
 - LinkedIn: **https://www.linkedin.com/in/emanuel-gonzalez-michea/**
 - GitHub: **https://github.com/emanuelgm1998-byte**
-- Credly: **https://www.credly.com/users/emanuel-gonzalez**
+- Credly: **https://www.credly.com/users/emanuel-gonzalez.f52e9a04**
 
 Para consultas de proyecto, el repositorio de perfil incluye una [ficha de proyecto](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte/blob/main/PROJECT-BRIEF.es.md) copiable.
 

@@ -85,6 +85,7 @@
   var header = document.getElementById("header");
   var menuToggle = document.getElementById("menuToggle");
   var nav = document.getElementById("nav");
+  var toTop = document.getElementById("toTop");
 
   function closeMenu() {
     if (!header) return;
@@ -116,6 +117,7 @@
 
   function onScroll() {
     if (header) header.classList.toggle("scrolled", window.scrollY > 12);
+    if (toTop) toTop.classList.toggle("show", window.scrollY > 600);
   }
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });

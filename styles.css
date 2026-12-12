@@ -468,6 +468,9 @@ img { max-width: 100%; height: auto; display: block; }
 .cert-name { display: block; font-weight: 700; color: var(--text); }
 .cert-verify { display: block; font-size: 0.82rem; color: var(--gold); margin-top: 4px; }
 .certs-note { font-size: 0.82rem; color: var(--muted); margin-top: 18px; }
+.certs-profile { margin-top: 10px; font-size: 0.9rem; }
+.certs-profile a { color: var(--gold-soft); }
+.certs-profile a:hover { color: var(--gold); }
 
 /* ---------- Expertise ---------- */
 .expertise {
@@ -691,6 +694,56 @@ img { max-width: 100%; height: auto; display: block; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
   .js .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- Back to top ---------- */
+.to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 40;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: rgba(10, 17, 32, 0.92);
+  color: var(--gold-soft);
+  font-size: 1.1rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ---------- Print ---------- */
+@media print {
+  html, body { background: #fff; color: #111; }
+  .site-header, .to-top, .skip-link, .scroll-hint, .cta-row,
+  .hero::before, .hero::after { display: none !important; }
+  .hero, .section, .hero-inner, .contact-inner {
+    background: none !important;
+    color: #111 !important;
+    padding: 16px 0 !important;
+    min-height: 0 !important;
+  }
+  .hero h1 { color: #111; background: none; -webkit-text-fill-color: #111; }
+  .kicker, .eyebrow, .hero p, .section-head p, .project p,
+  .certs-note, .footer-note { color: #333 !important; }
+  .js .reveal { opacity: 1 !important; transform: none !important; }
+  .project, .skill, .cert, .fact, .timeline-item, .contact-inner {
+    border-color: #ccc !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .tags li, .badge { border-color: #bbb !important; color: #222 !important; background: #fff !important; }
+  a { color: #111 !important; }
+  .site-footer { background: none; border-top: 1px solid #ccc; }
 }
 
 /* ---------- 404 ---------- */

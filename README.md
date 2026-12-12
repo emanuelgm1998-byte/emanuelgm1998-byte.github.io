@@ -153,7 +153,7 @@ Private repositories are shared as guided demos on request. They are intentional
 - Live portfolio: **https://emanuelgm1998-byte.github.io/**
 - LinkedIn: **https://www.linkedin.com/in/emanuel-gonzalez-michea/**
 - GitHub: **https://github.com/emanuelgm1998-byte**
-- Credly: **https://www.credly.com/users/emanuel-gonzalez**
+- Credly: **https://www.credly.com/users/emanuel-gonzalez.f52e9a04**
 
 For project enquiries, the profile repository includes a copyable [project brief](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte/blob/main/PROJECT-BRIEF.md).
 
