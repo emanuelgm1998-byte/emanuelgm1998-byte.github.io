@@ -24,12 +24,6 @@
   <a href="README.es.md"><strong>Leer en español</strong></a>
 </p>
 
-<p align="center">
-  <img src="assets/preview.png" alt="Desktop preview of the portfolio home page" width="900">
-  <br>
-  <sub>Home page at 1440 × 900.</sub>
-</p>
-
 ## Overview
 
 Personal portfolio for **AWS solutions architecture, cloud security and DevSecOps**. It presents the professional profile, the seven-project AWS Architecture Series, verified certifications, core expertise, education, complementary credentials and contact paths in one bilingual experience.
@@ -115,7 +109,7 @@ Modern evergreen browsers are supported. IntersectionObserver-driven reveals inc
 ├── assets/
 │   ├── og.png          # Open Graph / Twitter preview (1200 × 630)
 │   ├── banner.png      # Wide brand asset used in profile metadata
-│   ├── preview.png     # README preview (1440 × 900)
+│   ├── preview.png     # Desktop preview asset (1440 × 900)
 │   ├── certifications/ # AWS and CompTIA Credly badges
 │   └── icons/          # Six capability icons in AWS orange
 ├── README.md           # English documentation (this file)

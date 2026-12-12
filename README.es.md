@@ -24,12 +24,6 @@
   <a href="README.md"><strong>Read in English</strong></a>
 </p>
 
-<p align="center">
-  <img src="assets/preview.png" alt="Vista previa de escritorio de la página de inicio del portafolio" width="900">
-  <br>
-  <sub>Página de inicio a 1440 × 900.</sub>
-</p>
-
 ## Descripción general
 
 Portafolio personal de **arquitectura de soluciones AWS, seguridad cloud y DevSecOps**. Reúne el perfil profesional, la serie de siete proyectos de arquitectura AWS, certificaciones verificables, especialidades, formación, credenciales complementarias y vías de contacto en una experiencia bilingüe.
@@ -115,7 +109,7 @@ Se admiten navegadores modernos. Las apariciones con IntersectionObserver incluy
 ├── assets/
 │   ├── og.png          # Vista previa Open Graph / Twitter (1200 × 630)
 │   ├── banner.png      # Activo de marca ancho usado en metadatos del perfil
-│   ├── preview.png     # Vista previa del README (1440 × 900)
+│   ├── preview.png     # Vista previa de escritorio (1440 × 900)
 │   ├── certifications/ # Insignias oficiales AWS y CompTIA (Credly)
 │   └── icons/          # Seis iconos de capacidades en naranja AWS
 ├── README.md           # Documentación en inglés
