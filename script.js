@@ -32,7 +32,7 @@
     translations.forEach(translate => translate(english));
     toggle.hidden = false;
     toggle.lang = english ? "es" : "en";
-    toggle.querySelector("span").textContent = header ? (english ? "ES" : "EN") : (english ? "Español" : "English");
+    toggle.querySelector("span").textContent = english ? "Español" : "English";
     const action = english ? "Cambiar a español" : "Switch to English";
     toggle.setAttribute("aria-label", toggle.textContent.trim() + " — " + action);
     if (feedback) feedback.textContent = "";
@@ -46,20 +46,13 @@
     document.querySelector('meta[property="og:locale"]').content = english ? "en_US" : "es_CL";
   }
   const requestedLanguage = new URLSearchParams(location.search).get("lang");
-  let preferredLanguage = "en";
-  try {
-    if (localStorage.getItem("griffin-language") === "es") preferredLanguage = "es";
-  } catch { /* Preferences are optional. */ }
-  const hasLanguage = ["en", "es"].includes(requestedLanguage);
-  setLanguage(hasLanguage ? requestedLanguage : preferredLanguage);
+  setLanguage(requestedLanguage === "es" ? "es" : "en");
   toggle.addEventListener("click", () => {
     setLanguage(root.lang === "en" ? "es" : "en");
-    if (hasLanguage) {
-      const url = new URL(location.href);
-      url.searchParams.set("lang", root.lang);
-      history.replaceState(null, "", url);
-    }
-    try { localStorage.setItem("griffin-language", root.lang); } catch { /* Private browsing. */ }
+    const url = new URL(location.href);
+    if (root.lang === "es") url.searchParams.set("lang", "es");
+    else url.searchParams.delete("lang");
+    history.replaceState(null, "", url);
   });
 
   function setMenu(open) {
