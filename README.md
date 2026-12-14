@@ -4,7 +4,7 @@
 
 Griffin AWS provides independent infrastructure reviews for teams deciding whether to approve an AWS change. Each review covers costs, permissions, risks, acceptance criteria and rollback steps.
 
-The [sample decision brief](assets/reports/review-en.md) compares three Amazon ECS capacity options using illustrative figures. Open the [printable version](assets/reports/review-en.html) from the local site. Each of the seven architectures includes its validation status and technical documentation.
+The [sample decision brief](https://emanuelgm1998-byte.github.io/assets/reports/review-en.html) compares three Amazon ECS capacity options using illustrative figures. It includes a recommendation, a test plan and criteria for authorizing a pilot. [Download the one-page PDF](assets/reports/review-en.pdf) or [read the Markdown version](assets/reports/review-en.md).
 
 ## AWS Architecture Series
 
@@ -28,7 +28,7 @@ Higher Technical Degree in Cloud Administration from Instituto Profesional Provi
 
 - [AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543)
 - [CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)
-- [Credly profile and additional training](https://www.credly.com/users/emanuel-gonzalez.f52e9a04)
+- [Certifications on Credly](https://www.credly.com/users/emanuel-gonzalez.f52e9a04) · [Training badges on Credly](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly)
 
 ## Local preview and publishing
 

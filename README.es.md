@@ -1,10 +1,10 @@
 # Griffin AWS — Consultoría cloud independiente
 
-[Ver el sitio](https://emanuelgm1998-byte.github.io/) · [Read in English](README.md)
+[Ver el sitio](https://emanuelgm1998-byte.github.io/?lang=es) · [Read in English](README.md)
 
 Griffin AWS ofrece revisiones independientes de infraestructura para equipos que deben aprobar cambios en AWS. La revisión compara costos y permisos, identifica riesgos y define criterios de prueba y reversión.
 
-El [informe de ejemplo](assets/reports/review-es.md) muestra cómo comparar tres opciones de capacidad en Amazon ECS con cifras ilustrativas. La [versión imprimible](assets/reports/review-es.html) se abre desde el sitio local. Las siete arquitecturas incluyen su estado de validación y la documentación correspondiente.
+El [informe de ejemplo](https://emanuelgm1998-byte.github.io/assets/reports/review-es.html) compara tres opciones de capacidad en Amazon ECS con cifras ilustrativas. Incluye una recomendación, un plan de pruebas y criterios para autorizar un piloto. [Descargar el PDF de una página](assets/reports/review-es.pdf) o [leer la versión en Markdown](assets/reports/review-es.md).
 
 ## Serie de arquitectura AWS
 
@@ -28,7 +28,7 @@ Técnico de Nivel Superior en Administración en la Nube por el Instituto Profes
 
 - [AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543)
 - [CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)
-- [Perfil de Credly y formación complementaria](https://www.credly.com/users/emanuel-gonzalez.f52e9a04)
+- [Certificaciones en Credly](https://www.credly.com/users/emanuel-gonzalez.f52e9a04) · [Insignias de formación en Credly](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly)
 
 ## Ejecución local y publicación
 

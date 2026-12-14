@@ -45,13 +45,20 @@
     for (const tag of document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')) tag.content = document.title;
     document.querySelector('meta[property="og:locale"]').content = english ? "en_US" : "es_CL";
   }
-  let initialLanguage = "en";
+  const requestedLanguage = new URLSearchParams(location.search).get("lang");
+  let preferredLanguage = "en";
   try {
-    if (localStorage.getItem("griffin-language") === "es") initialLanguage = "es";
+    if (localStorage.getItem("griffin-language") === "es") preferredLanguage = "es";
   } catch { /* Preferences are optional. */ }
-  setLanguage(initialLanguage);
+  const hasLanguage = ["en", "es"].includes(requestedLanguage);
+  setLanguage(hasLanguage ? requestedLanguage : preferredLanguage);
   toggle.addEventListener("click", () => {
     setLanguage(root.lang === "en" ? "es" : "en");
+    if (hasLanguage) {
+      const url = new URL(location.href);
+      url.searchParams.set("lang", root.lang);
+      history.replaceState(null, "", url);
+    }
     try { localStorage.setItem("griffin-language", root.lang); } catch { /* Private browsing. */ }
   });
 
@@ -71,7 +78,9 @@
       setMenu(opening);
       if (opening) nav.querySelector("a").focus();
     });
-    nav.addEventListener("click", () => setMenu(false));
+    header.addEventListener("click", event => {
+      if (event.target.closest("a")) setMenu(false);
+    });
     document.addEventListener("keydown", event => {
       if (event.key === "Escape" && header.classList.contains("nav-open")) {
         setMenu(false);
@@ -103,7 +112,7 @@
 
   // All projects are visible in the HTML if scripts are unavailable.
   const tabs = [...document.querySelectorAll('[role="tab"]')];
-  function selectProject(index) {
+  function selectProject(index, updateLink = false) {
     tabs.forEach((tab, i) => {
       const panel = byId(tab.getAttribute("aria-controls"));
       const active = i === index;
@@ -111,20 +120,23 @@
       tab.setAttribute("aria-selected", String(active));
       panel.hidden = !active;
     });
+    if (updateLink) {
+      history.replaceState(null, "", "#" + tabs[index].getAttribute("aria-controls"));
+    }
   }
   tabs.forEach((tab, i) => {
     const panel = byId(tab.getAttribute("aria-controls"));
     panel.setAttribute("role", "tabpanel");
     panel.setAttribute("aria-labelledby", tab.id);
     panel.tabIndex = 0;
-    tab.addEventListener("click", () => selectProject(i));
+    tab.addEventListener("click", () => selectProject(i, true));
     tab.addEventListener("keydown", event => {
       const keys = { ArrowLeft: i - 1, ArrowRight: i + 1, Home: 0, End: tabs.length - 1 };
       if (!Object.hasOwn(keys, event.key)) return;
       event.preventDefault();
       const index = (keys[event.key] + tabs.length) % tabs.length;
-      selectProject(index);
-      tabs[index].focus();
+      selectProject(index, true);
+      tabs[index].focus({ preventScroll: true });
     });
   });
   if (tabs.length) {
@@ -133,14 +145,18 @@
       const index = tabs.findIndex(tab => "#" + tab.getAttribute("aria-controls") === location.hash);
       if (index < 0) return;
       selectProject(index);
+      tabs[index].focus({ preventScroll: true });
       tabs[0].parentElement.scrollIntoView({ block: "start" });
     }
     selectProject(0);
     openCase();
     window.addEventListener("hashchange", openCase);
     for (const link of document.querySelectorAll(".services a")) {
-      link.addEventListener("click", () => {
-        if (location.hash === link.hash) openCase();
+      link.addEventListener("click", event => {
+        if (location.hash === link.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+          event.preventDefault();
+          openCase();
+        }
       });
     }
   }
@@ -153,6 +169,7 @@
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         large.src = link.href;
+        byId("original").href = link.href;
         viewer.append(large);
         large.alt = link.querySelector("img").alt;
         byId("caption").textContent = link.nextElementSibling.textContent;
