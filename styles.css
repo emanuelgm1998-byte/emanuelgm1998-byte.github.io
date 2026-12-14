@@ -97,7 +97,7 @@ p { text-wrap: pretty; color: var(--slate); }
 .intro { display: grid; grid-template-columns: var(--grid); align-items: center; padding-block: clamp(64px, 5.6vw, 100px) clamp(160px, 11.5vw, 208px); }
 .hero-copy { grid-column: span 7; }
 .hero .eyebrow { letter-spacing: .23em; margin-bottom: 24px; font-size: clamp(.7rem, .93vw, .9rem); }
-.hero-art { grid-column: 8 / -1; width: min(24vw, 285px); justify-self: center; filter: saturate(.77); }
+.hero-art { grid-column: 8 / -1; width: min(24vw, 285px); justify-self: center; }
 .tagline { margin-top: 24px; max-width: 555px; font-size: clamp(1.04rem, 1.4vw, 1.26rem); line-height: 1.53; color: var(--light); }
 .actions, .btn, .project-link, #copy, .mail { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .actions { margin-top: 36px; gap: 32px; }
