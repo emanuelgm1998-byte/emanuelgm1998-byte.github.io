@@ -9,6 +9,15 @@
   const nav = byId("nav");
   const feedback = byId("feedback");
 
+  // Use the same translated labels and stable case IDs in both controls.
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const picker = byId("project-select");
+  for (const tab of tabs) {
+    const option = new Option(tab.textContent, tab.getAttribute("aria-controls"));
+    option.dataset.es = tab.dataset.es;
+    picker.add(option);
+  }
+
   // Keep the English source intact when switching languages repeatedly.
   const translations = [];
   for (const attr of ["text", "aria-label", "alt", "href"]) {
@@ -100,12 +109,13 @@
     };
     updateNavigation();
     window.addEventListener("scroll", updateNavigation, {passive: true});
-    window.addEventListener("resize", () => { setMenu(false); updateNavigation(); });
+    window.matchMedia("(max-width: 960px)").addEventListener("change", () => setMenu(false));
+    window.addEventListener("resize", updateNavigation);
   }
 
   // All projects are visible in the HTML if scripts are unavailable.
-  const tabs = [...document.querySelectorAll('[role="tab"]')];
   function selectProject(index, updateLink = false) {
+    picker.selectedIndex = index;
     tabs.forEach((tab, i) => {
       const panel = byId(tab.getAttribute("aria-controls"));
       const active = i === index;
@@ -118,10 +128,6 @@
     }
   }
   tabs.forEach((tab, i) => {
-    const panel = byId(tab.getAttribute("aria-controls"));
-    panel.setAttribute("role", "tabpanel");
-    panel.setAttribute("aria-labelledby", tab.id);
-    panel.tabIndex = 0;
     tab.addEventListener("click", () => selectProject(i, true));
     tab.addEventListener("keydown", event => {
       const keys = { ArrowLeft: i - 1, ArrowRight: i + 1, Home: 0, End: tabs.length - 1 };
@@ -133,13 +139,31 @@
     });
   });
   if (tabs.length) {
-    tabs[0].parentElement.hidden = false;
+    const tablist = tabs[0].parentElement;
+    const compact = window.matchMedia("(max-width: 960px)");
+    function updateControls() {
+      tablist.hidden = compact.matches;
+      picker.parentElement.hidden = !compact.matches;
+      tabs.forEach(tab => {
+        const panel = byId(tab.getAttribute("aria-controls"));
+        const heading = panel.querySelector("h3");
+        heading.id = panel.id + "-title";
+        panel.setAttribute("role", compact.matches ? "region" : "tabpanel");
+        panel.setAttribute("aria-labelledby", compact.matches ? heading.id : tab.id);
+        if (compact.matches) panel.removeAttribute("tabindex");
+        else panel.tabIndex = 0;
+      });
+    }
+    updateControls();
+    compact.addEventListener("change", updateControls);
+    picker.addEventListener("change", () => selectProject(picker.selectedIndex, true));
     function openCase() {
       const index = tabs.findIndex(tab => "#" + tab.getAttribute("aria-controls") === location.hash);
       if (index < 0) return;
       selectProject(index);
-      tabs[index].focus({ preventScroll: true });
-      tabs[0].parentElement.scrollIntoView({ block: "start" });
+      const control = compact.matches ? picker : tabs[index];
+      control.focus({ preventScroll: true });
+      control.parentElement.scrollIntoView({ block: "start" });
     }
     selectProject(0);
     openCase();
