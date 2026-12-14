@@ -2,7 +2,9 @@
 
 [Ver el sitio](https://emanuelgm1998-byte.github.io/) · [Read in English](README.md)
 
-Presento mi trabajo en **arquitectura AWS, seguridad cloud y DevSecOps**. El sitio reúne siete proyectos, mi formación y mis credenciales en español e inglés. Los nueve repositorios son públicos.
+Griffin AWS ofrece revisiones independientes de infraestructura para equipos que deben aprobar cambios en AWS. La revisión compara costos y permisos, identifica riesgos y define criterios de prueba y reversión.
+
+El [informe de ejemplo](assets/reports/review-es.md) muestra cómo comparar tres opciones de capacidad en Amazon ECS con cifras ilustrativas. La [versión imprimible](assets/reports/review-es.html) se abre desde el sitio local. Las siete arquitecturas incluyen su estado de validación y la documentación correspondiente.
 
 ## Serie de arquitectura AWS
 
@@ -36,7 +38,7 @@ Desde la raíz del repositorio, ejecuta el servidor con Python 3 y abre [localho
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-GitHub Pages publica la raíz de la rama `main`. El sitio usa HTML, CSS y JavaScript sin compilación. Los textos bilingües están en `index.html`. La identidad visual incluye `assets/griffin.png` y `assets/aws-logo.svg`. Las cuatro imágenes WebP de los proyectos públicos se encuentran en `assets/projects/`.
+GitHub Pages publica la raíz de `main`. El sitio usa HTML, CSS y JavaScript sin compilación. `index.html` incluye ambos idiomas, `assets/projects/` contiene los diagramas y las capturas, y `assets/reports/` reúne los informes. Las tipografías Inter y UnifrakturMaguntia se sirven localmente.
 
 ## Contacto
 

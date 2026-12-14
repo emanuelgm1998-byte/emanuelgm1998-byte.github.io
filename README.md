@@ -2,7 +2,9 @@
 
 [View the site](https://emanuelgm1998-byte.github.io/) · [Leer en español](README.es.md)
 
-I work in **AWS architecture, cloud security and DevSecOps**. This portfolio presents seven projects, my education and my credentials in English and Spanish. All nine repositories are public.
+Griffin AWS provides independent infrastructure reviews for teams deciding whether to approve an AWS change. Each review covers costs, permissions, risks, acceptance criteria and rollback steps.
+
+The [sample decision brief](assets/reports/review-en.md) compares three Amazon ECS capacity options using illustrative figures. Open the [printable version](assets/reports/review-en.html) from the local site. Each of the seven architectures includes its validation status and technical documentation.
 
 ## AWS Architecture Series
 
@@ -36,7 +38,7 @@ From the repository root, start the server with Python 3 and open [localhost:808
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-GitHub Pages serves the root of the `main` branch. The site uses HTML, CSS and JavaScript without a build step. Both languages are maintained in `index.html`. Brand assets include `assets/griffin.png` and `assets/aws-logo.svg`. The four WebP images for the public projects are in `assets/projects/`.
+GitHub Pages serves the root of `main`. The site uses HTML, CSS and JavaScript without a build step. `index.html` contains both languages, `assets/projects/` holds diagrams and screenshots, and `assets/reports/` contains the sample reports. Inter and UnifrakturMaguntia are served locally.
 
 ## Contact
 

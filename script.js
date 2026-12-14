@@ -32,14 +32,15 @@
     translations.forEach(translate => translate(english));
     toggle.hidden = false;
     toggle.lang = english ? "es" : "en";
-    toggle.querySelector("span").textContent = english ? "Español" : "English";
-    toggle.setAttribute("aria-label", english ? "Cambiar a español" : "Switch to English");
+    toggle.querySelector("span").textContent = header ? (english ? "ES" : "EN") : (english ? "Español" : "English");
+    const action = english ? "Cambiar a español" : "Switch to English";
+    toggle.setAttribute("aria-label", toggle.textContent.trim() + " — " + action);
     if (feedback) feedback.textContent = "";
     if (menu) setMenu(false);
     if (!enDescription) return;
-    document.title = english ? enTitle : "Griffin AWS | Arquitectura, seguridad cloud y DevSecOps";
+    document.title = english ? enTitle : "Griffin AWS | Revisión independiente de infraestructura AWS";
     const description = english ? enDescription
-      : "Consultoría independiente en AWS con Emanuel González Michea. Compara costos, prioriza riesgos y automatiza despliegues.";
+      : "Compara costos, permisos y alternativas de despliegue antes de aprobar un cambio en AWS. Recibe un informe para ingeniería y finanzas.";
     for (const tag of document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')) tag.content = description;
     for (const tag of document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')) tag.content = document.title;
     document.querySelector('meta[property="og:locale"]').content = english ? "en_US" : "es_CL";
@@ -65,7 +66,11 @@
   if (header) {
     menu.hidden = false;
     header.classList.add("enhanced");
-    menu.addEventListener("click", () => setMenu(!header.classList.contains("nav-open")));
+    menu.addEventListener("click", () => {
+      const opening = !header.classList.contains("nav-open");
+      setMenu(opening);
+      if (opening) nav.querySelector("a").focus();
+    });
     nav.addEventListener("click", () => setMenu(false));
     document.addEventListener("keydown", event => {
       if (event.key === "Escape" && header.classList.contains("nav-open")) {
@@ -123,9 +128,21 @@
     });
   });
   if (tabs.length) {
-    const index = tabs.findIndex(tab => "#" + tab.getAttribute("aria-controls") === location.hash);
-    selectProject(Math.max(0, index));
     tabs[0].parentElement.hidden = false;
+    function openCase() {
+      const index = tabs.findIndex(tab => "#" + tab.getAttribute("aria-controls") === location.hash);
+      if (index < 0) return;
+      selectProject(index);
+      tabs[0].parentElement.scrollIntoView({ block: "start" });
+    }
+    selectProject(0);
+    openCase();
+    window.addEventListener("hashchange", openCase);
+    for (const link of document.querySelectorAll(".services a")) {
+      link.addEventListener("click", () => {
+        if (location.hash === link.hash) openCase();
+      });
+    }
   }
 
   const viewer = byId("viewer");

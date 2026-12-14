@@ -6,7 +6,7 @@
   <title>Griffin AWS | Independent AWS infrastructure reviews</title>
   <meta name="description" content="Independent review of a proposed AWS change. Give engineering and finance a written comparison of cost, access and release options before deployment.">
   <meta name="author" content="Emanuel González">
-  <meta name="theme-color" content="#04080e">
+  <meta name="theme-color" content="#080d15">
   <link rel="canonical" href="https://emanuelgm1998-byte.github.io/">
 
   <meta property="og:type" content="website">
@@ -14,7 +14,7 @@
   <meta property="og:title" content="Griffin AWS | Independent AWS infrastructure reviews">
   <meta property="og:description" content="Independent review of a proposed AWS change. Give engineering and finance a written comparison of cost, access and release options before deployment.">
   <meta property="og:url" content="https://emanuelgm1998-byte.github.io/">
-  <meta property="og:image" content="https://emanuelgm1998-byte.github.io/assets/preview.png?v=10">
+  <meta property="og:image" content="https://emanuelgm1998-byte.github.io/assets/preview.png?v=12">
   <meta property="og:image:width" content="1440">
   <meta property="og:image:height" content="900">
   <meta property="og:image:alt" content="Griffin AWS — Independent cloud consulting by Emanuel González Michea">
@@ -22,13 +22,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Griffin AWS | Independent AWS infrastructure reviews">
   <meta name="twitter:description" content="Independent review of a proposed AWS change. Give engineering and finance a written comparison of cost, access and release options before deployment.">
-  <meta name="twitter:image" content="https://emanuelgm1998-byte.github.io/assets/preview.png?v=10">
+  <meta name="twitter:image" content="https://emanuelgm1998-byte.github.io/assets/preview.png?v=12">
   <meta name="twitter:image:alt" content="Griffin AWS — Independent cloud consulting by Emanuel González Michea">
 
   <link rel="icon" href="assets/griffin.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/inter.woff2" crossorigin>
   <link rel="preload" as="font" type="font/ttf" href="assets/UnifrakturMaguntia-Book.ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=11">
-  <script src="script.js?v=7" defer></script>
+  <link rel="stylesheet" href="styles.css?v=12">
+  <script src="script.js?v=8" defer></script>
 
   <script type="application/ld+json">
   {
@@ -76,79 +77,242 @@
   <header class="site-header" id="header">
     <div class="wrap nav-wrap">
       <a class="brand" href="#top" aria-label="Griffin AWS, home" data-es-aria-label="Griffin AWS, inicio">Griffin <img src="assets/aws-logo.svg" width="56" height="35" alt="AWS"></a>
+      <nav id="nav" aria-label="Main navigation" data-es-aria-label="Navegación principal">
+        <a href="#especialidades" data-es="Servicios">Services</a>
+        <a href="#approach" data-es="Método">Approach</a>
+        <a href="#portafolio" data-es="Soluciones">Solutions</a>
+        <a href="#sample-review" data-es="Informe">Sample report</a>
+        <a href="#sobre-mi" data-es="Perfil">About</a>
+        <a class="mobile-contact" href="#contacto" data-es="Contacto">Contact</a>
+      </nav>
       <div class="nav-actions">
-        <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar a español" lang="es" hidden><span>Español</span></button>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" hidden>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar a español" lang="es" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>ES</span>
+        </button>
+        <a href="#contacto" class="nav-contact"><span data-es="Contacto">Contact</span> <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu" hidden>
           <span></span><span></span><span></span>
         </button>
       </div>
-      <nav id="nav" aria-label="Main navigation" data-es-aria-label="Navegación principal">
-        <a href="#especialidades" data-es="Servicios">Services</a>
-        <a href="#portafolio" data-es="Proyectos">Projects</a>
-        <a href="#repositories" data-es="Repositorios">Repositories</a>
-        <a href="#sobre-mi" data-es="Consultor">Consultant</a>
-        <a href="#contacto" data-es="Contacto">Get in touch</a>
-      </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="wrap">
-        <div class="intro">
-          <div class="hero-art" aria-hidden="true">
-            <img src="assets/griffin.png" width="241" height="235" alt="">
-            <img class="aws-mark" src="assets/aws-logo.svg" width="56" height="35" alt="">
-          </div>
-          <div class="hero-copy">
-            <p class="eyebrow" data-es="Revisión independiente de infraestructura AWS">Independent AWS infrastructure review</p>
-            <h1><span data-es="Evalúa tu cambio">Know what you’re</span> <em data-es="antes de desplegar.">approving in AWS.</em></h1>
-            <p class="tagline" data-es="Reviso el cambio que tu equipo propone en Terraform. Ingeniería y finanzas reciben una recomendación escrita con el costo esperado, los permisos que cambian y las pruebas que conviene exigir antes del despliegue.">I review the Terraform change your team plans to ship. Engineering and finance get a written recommendation covering expected cost, changes in access and what to test before release.</p>
-            <div class="actions">
-              <a class="btn primary" href="mailto:emanuelgm1998@gmail.com?subject=AWS%20change%20review&amp;body=Proposed%20change%3A%0D%0ADecision%20we%20need%20to%20make%3A%0D%0ATarget%20date%20(if%20known)%3A" data-es-href="mailto:emanuelgm1998@gmail.com?subject=Revisi%C3%B3n%20de%20un%20cambio%20en%20AWS&amp;body=Cambio%20previsto%3A%0D%0ADecisi%C3%B3n%20que%20necesitamos%20tomar%3A%0D%0AFecha%20objetivo%20(si%20est%C3%A1%20definida)%3A"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Consultar por un cambio">Discuss a change</span></a>
-              <a class="btn secondary" href="#sample-review"><span data-es="Ver un caso de ejemplo">See a sample decision</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-            </div>
+      <div class="wrap intro">
+        <div class="hero-copy">
+          <p class="eyebrow" data-es="Consultoría independiente en AWS">Independent AWS consulting</p>
+          <h1><span data-es="Arquitectura cloud">Cloud architecture</span> <span data-es="para decisiones">for critical business</span> <em data-es="empresariales críticas.">decisions.</em></h1>
+          <p class="tagline" data-es="Evalúa costos, riesgos de seguridad y condiciones de despliegue antes de aprobar un cambio en AWS.">Review cloud costs, security risks and deployment readiness before you approve a change in AWS.</p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:emanuelgm1998@gmail.com?subject=AWS%20change%20review&amp;body=Proposed%20change%3A%0D%0ADecision%20we%20need%20to%20make%3A%0D%0ATarget%20date%20(if%20known)%3A" data-es-href="mailto:emanuelgm1998@gmail.com?subject=Revisi%C3%B3n%20de%20un%20cambio%20en%20AWS&amp;body=Cambio%20previsto%3A%0D%0ADecisi%C3%B3n%20que%20necesitamos%20tomar%3A%0D%0AFecha%20objetivo%20(si%20est%C3%A1%20definida)%3A"><span data-es="Consultar mi proyecto">Discuss your project</span> <span aria-hidden="true">↗</span></a>
+            <a class="btn secondary" href="#portafolio"><span data-es="Explorar soluciones">Explore solutions</span> <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="trust" id="certificaciones">
-          <div><strong>Emanuel González Michea</strong><span data-es="Consultor cloud · Chile · Remoto">Cloud consultant · Chile · Remote</span></div>
-          <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" target="_blank" rel="noopener"><img width="78" height="78" src="assets/certifications/aws-developer-associate.png" alt=""><span>AWS Certified<br>Developer – Associate</span></a>
-          <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce" target="_blank" rel="noopener"><img width="78" height="78" src="assets/certifications/comptia-security-plus.png" alt=""><span>CompTIA<br>Security+ ce</span></a>
-        </div>
+        <img class="hero-art" width="640" height="640" src="assets/emblem-640.webp" srcset="assets/emblem-320.webp 320w, assets/emblem-640.webp 640w" sizes="(max-width: 720px) 122px, (max-width: 1200px) 24vw, 285px" fetchpriority="high" alt="">
       </div>
     </section>
 
     <section class="section practice" id="especialidades">
       <div class="wrap">
-        <p class="eyebrow" data-es="Servicios">Services</p>
-        <h2 data-es="Qué recibes con la revisión">What your team receives</h2>
-        <div class="columns">
-          <article>
-            <img src="assets/icons/architecture.svg" width="42" height="42" alt="" loading="lazy">
-            <h3 data-es="Comparación de costos">A cost comparison</h3>
-            <p data-es="Compara alternativas antes de invertir. Recibe un diagrama de arquitectura, una estimación de costos y los supuestos que la sustentan.">Compare architecture options before committing to a build. Get a diagram, a cost estimate and the assumptions behind it.</p>
-          </article>
-          <article>
-            <img src="assets/icons/security.svg" width="42" height="42" alt="" loading="lazy">
-            <h3 data-es="Prioridades de seguridad">Security priorities</h3>
-            <p data-es="Identifica fallas en permisos y configuración. Recibe un plan de acción por prioridad con una prueba para verificar cada corrección.">Find gaps in permissions and configuration. Get a prioritized action plan with a test for each fix.</p>
-          </article>
-          <article>
-            <img src="assets/icons/devsecops.svg" width="42" height="42" alt="" loading="lazy">
-            <h3 data-es="Plan de despliegue y reversión">A release and rollback plan</h3>
-            <p data-es="Recibe los controles que conviene ejecutar antes de desplegar, una condición para detener el cambio y los pasos para volver a la versión anterior.">Get a list of pre-deployment checks, a condition for stopping the rollout and the steps to restore the previous version.</p>
-          </article>
+        <p class="eyebrow" data-es="Especialidades">Our expertise</p>
+        <h2 data-es="Servicios de consultoría AWS">AWS consulting services</h2>
+        <div class="services">
+          <a href="#case-4">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+            <h3><span data-es="Arquitectura cloud">Cloud architecture</span> <span aria-hidden="true">↘</span></h3>
+            <p data-es="Define la red y las responsabilidades antes de abrir un entorno AWS.">Define network boundaries and responsibilities before opening a new AWS environment.</p>
+          </a>
+          <a href="#case-0">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2l9 4v6q0 6-9 10-9-4-9-10V6zM8 12l3 3 5-6"/></svg>
+            <h3><span data-es="Seguridad cloud">Cloud security</span> <span aria-hidden="true">↘</span></h3>
+            <p data-es="Decide qué permisos y configuraciones requieren atención prioritaria.">Identify which permissions and configuration gaps deserve attention first.</p>
+          </a>
+          <a href="#case-1">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21h4v-7H3zM10 21h4V9h-4zM17 21h4V3h-4z"/></svg>
+            <h3><span data-es="FinOps">FinOps</span> <span aria-hidden="true">↘</span></h3>
+            <p data-es="Compara el costo mensual de cambios en Terraform con distintos niveles de uso.">Compare the monthly cost of Terraform changes under different usage assumptions.</p>
+          </a>
+          <a href="#case-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3a2 2 0 1 0 .1 0M5 7v10m0 0a2 2 0 1 0 .1 0M19 3a2 2 0 1 0 .1 0M19 7q0 6-14 6"/></svg>
+            <h3><span data-es="DevSecOps">DevSecOps</span> <span aria-hidden="true">↘</span></h3>
+            <p data-es="Define qué controles y evidencias se requieren para autorizar una versión.">Choose the checks and evidence required to authorize a release.</p>
+          </a>
+          <a href="#case-6">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>
+            <h3><span data-es="Modernización de aplicaciones">Application modernization</span> <span aria-hidden="true">↘</span></h3>
+            <p data-es="Planifica cómo escalar contenedores o aislar clientes en una aplicación SaaS.">Plan how to scale a container service or isolate tenants in a SaaS application.</p>
+          </a>
+          <a href="#case-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 4h7v6H2zM15 14h7v6h-7zM9 7h10v4m-4 6H5v-4M16 9l3 3 3-3M2 15l3-3 3 3"/></svg>
+            <h3><span data-es="Automatización inteligente">Intelligent automation</span> <span aria-hidden="true">↘</span></h3>
+            <p data-es="Decide qué tareas comerciales automatizar y cuándo exigir aprobación humana.">Decide which sales tasks to automate and where a person must approve a reply.</p>
+          </a>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="wrap">
+        <p class="eyebrow" data-es="Método de trabajo">Our approach</p>
+        <div class="repo-head">
+          <h2 data-es="Cómo funciona la revisión">How the review works</h2>
+          <a href="#sample-review"><span data-es="Ver informe de ejemplo">See a sample report</span> ↓</a>
+        </div>
+        <ol class="steps">
+          <li><h3 data-es="Contexto">Discover</h3><p data-es="Acordamos la decisión, el alcance y las restricciones.">Agree on the business decision, scope and constraints.</p></li>
+          <li><h3 data-es="Evaluación">Assess</h3><p data-es="Reviso la arquitectura, los accesos y los supuestos de costo.">Review the proposed architecture, access and cost assumptions.</p></li>
+          <li><h3 data-es="Recomendación">Recommend</h3><p data-es="Comparo alternativas y priorizo cambios según su impacto.">Compare options and prioritize changes by impact.</p></li>
+          <li><h3 data-es="Validación">Validate</h3><p data-es="Defino pruebas de aceptación, condiciones de parada y pasos de reversión.">Define acceptance tests, stop conditions and rollback steps.</p></li>
+          <li><h3 data-es="Entrega">Handover</h3><p data-es="Recibes un informe de decisión para ingeniería y finanzas.">Receive a written recommendation for engineering and finance.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section projects" id="portafolio">
+      <div class="wrap">
+        <p class="eyebrow" data-es="Soluciones destacadas">Featured solutions</p>
+        <div class="repo-head">
+          <h2 data-es="Siete arquitecturas de referencia">Seven reference architectures</h2>
+          <a href="#repositories"><span data-es="Ver los 9 repositorios">View all 9 repositories</span> ↓</a>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Reference architectures" data-es-aria-label="Arquitecturas de referencia" hidden>
+          <button id="tab-4" role="tab" type="button" aria-controls="case-4" data-es="Base">Foundation</button>
+          <button id="tab-5" role="tab" type="button" aria-controls="case-5" data-es="DevSecOps">DevSecOps</button>
+          <button id="tab-6" role="tab" type="button" aria-controls="case-6" data-es="Contenedores">Containers</button>
+          <button id="tab-2" role="tab" type="button" aria-controls="case-2" data-es="SaaS">SaaS</button>
+          <button id="tab-0" role="tab" type="button" aria-controls="case-0" data-es="Seguridad">Security</button>
+          <button id="tab-1" role="tab" type="button" aria-controls="case-1" data-es="FinOps">FinOps</button>
+          <button id="tab-3" role="tab" type="button" aria-controls="case-3" data-es="Automatización">Automation</button>
+        </div>
+        <div class="project" id="case-4">
+          <div class="project-copy">
+            <p class="eyebrow">GF-01 &nbsp; / &nbsp; Secure Cloud Foundation</p>
+            <h3 data-es="¿Cómo organizar una cuenta AWS nueva?">How should a new AWS account be organized?</h3>
+            <p data-es="Una base regional en Terraform permite separar redes, definir accesos y registrar actividad. Revisa los límites antes de añadir cargas de trabajo.">Use a regional Terraform baseline to separate networks, define access and record activity. Review the proposed boundaries before adding workloads.</p>
+            <p class="stack">Terraform · IAM · VPC</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation" data-es-href="https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span> ↗</a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/foundation.svg" aria-label="Enlarge Secure Cloud Foundation" data-es-aria-label="Ampliar Secure Cloud Foundation">
+              <img loading="lazy" src="assets/projects/foundation.svg" width="1280" height="800" alt="Regional network and access controls" data-es-alt="Red regional y controles de acceso">
+              <span aria-hidden="true">＋</span>
+            </a>
+            <figcaption data-es="Validación local · Hallazgos de Checkov abiertos · Despliegue pendiente">Local validation · Open Checkov findings · AWS deployment untested</figcaption>
+          </figure>
+        </div>
+        <div class="project" id="case-5">
+          <div class="project-copy">
+            <p class="eyebrow">GF-02 &nbsp; / &nbsp; DevSecOps Platform</p>
+            <h3 data-es="¿Qué controles deben detener una entrega?">Which checks should block a release?</h3>
+            <p data-es="Aplica controles comunes en los repositorios. Una configuración compartida reúne pruebas de código, revisión de dependencias e informes para aprobar la entrega.">Apply the same checks across repositories. A shared configuration connects code tests, dependency checks and reports for release approval.</p>
+            <p class="stack">Python · GitHub Actions · Terraform</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-devsecops-platform" data-es-href="https://github.com/emanuelgm1998-byte/aws-devsecops-platform/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span> ↗</a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/devsecops.png" aria-label="Enlarge DevSecOps Platform" data-es-aria-label="Ampliar DevSecOps Platform">
+              <img loading="lazy" src="assets/projects/devsecops.png" width="1280" height="800" alt="Release checks and delivery workflow" data-es-alt="Controles de entrega e integración continua">
+              <span aria-hidden="true">＋</span>
+            </a>
+            <figcaption data-es="Validación local · Flujos alojados y despliegue en AWS pendientes">Validated locally · Hosted workflows and AWS deployment pending</figcaption>
+          </figure>
+        </div>
+        <div class="project" id="case-6">
+          <div class="project-copy">
+            <p class="eyebrow">GF-03 &nbsp; / &nbsp; Container Platform</p>
+            <h3 data-es="¿Cómo escalar un servicio privado según la demanda?">How can a private service scale with demand?</h3>
+            <p data-es="Compara reglas de escalado y controles de despliegue para ECS Fargate en subredes privadas. Define cómo restaurar la versión anterior del contenedor.">Compare scaling rules and deployment controls for ECS Fargate services in private subnets. Define how to restore the previous container version.</p>
+            <p class="stack">Amazon ECS · Fargate · Terraform</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-container-platform" data-es-href="https://github.com/emanuelgm1998-byte/aws-container-platform/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span> ↗</a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/containers.png" aria-label="Enlarge Container Platform" data-es-aria-label="Ampliar Container Platform">
+              <img loading="lazy" src="assets/projects/containers.png" width="1280" height="800" alt="Network and service layout for ECS Fargate" data-es-alt="Red y servicios de ECS Fargate">
+              <span aria-hidden="true">＋</span>
+            </a>
+            <figcaption data-es="Infraestructura como código · Hallazgos de Checkov abiertos · Validación en AWS pendiente">Infrastructure code · Open Checkov findings · AWS acceptance pending</figcaption>
+          </figure>
+        </div>
+        <div class="project" id="case-2">
+          <div class="project-copy">
+            <p class="eyebrow">GF-04 &nbsp; / &nbsp; Serverless SaaS Architecture</p>
+            <h3 data-es="¿Cómo separar los datos de cada cliente?">How do you isolate tenant data?</h3>
+            <p data-es="Los diagramas muestran cómo autenticar solicitudes, limitar el acceso de cada cliente y recuperar tareas en segundo plano. El diseño queda documentado para guiar la implementación y sus pruebas.">Diagrams show how to authenticate requests, isolate tenant access and recover background jobs. The design documents what to implement and test.</p>
+            <p class="stack">Cognito · Lambda · DynamoDB</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" data-es-href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/serverless-architecture.webp" aria-label="Enlarge image for Serverless SaaS Architecture" data-es-aria-label="Ampliar imagen de Serverless SaaS Architecture">
+              <img loading="lazy" src="assets/projects/serverless-architecture.webp" width="1280" height="820" alt="Reference architecture from the serverless project." data-es-alt="Arquitectura de referencia del proyecto serverless.">
+              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
+            </a>
+            <figcaption data-es="Diseño de referencia previo a la implementación.">Reference design for future implementation.</figcaption>
+          </figure>
+        </div>
+        <div class="project" id="case-0">
+          <div class="project-copy">
+            <p class="eyebrow">GF-05 &nbsp; / &nbsp; Cloud Security &amp; CSPM</p>
+            <h3 data-es="¿Qué riesgo conviene resolver primero?">Which risk should you tackle first?</h3>
+            <p data-es="El panel agrupa hallazgos de seguridad y muestra qué controles cubren cada riesgo. El equipo puede revisar una propuesta de corrección y simularla antes de tocar su entorno.">The dashboard groups security findings and shows which controls cover each risk. Teams can review a proposed fix and simulate it before changing their environment.</p>
+            <p class="stack">Python · React · Terraform</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" data-es-href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/cspm-dashboard.webp" aria-label="Enlarge image for Cloud Security &amp; CSPM" data-es-aria-label="Ampliar imagen de Cloud Security &amp; CSPM">
+              <img loading="lazy" src="assets/projects/cspm-dashboard.webp" width="1250" height="1000" alt="Independent project dashboard with synthetic data." data-es-alt="Panel independiente del proyecto con datos sintéticos.">
+              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
+            </a>
+            <figcaption data-es="Panel propio con datos simulados.">Independent dashboard with simulated data.</figcaption>
+          </figure>
+        </div>
+        <div class="project" id="case-1">
+          <div class="project-copy">
+            <p class="eyebrow">GF-06 &nbsp; / &nbsp; Intelligent FinOps</p>
+            <h3 data-es="¿Cómo cambiaría la factura de AWS?">How would a change affect your AWS bill?</h3>
+            <p data-es="Los escenarios comparan el costo estimado de distintas configuraciones de Terraform. Puedes revisar los supuestos de uso y el cambio propuesto en el código antes de aplicarlo.">Compare estimated costs for alternative Terraform configurations. Inspect usage assumptions and review the proposed code change before applying it.</p>
+            <p class="stack">Python · React · Terraform</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" data-es-href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/finops-dashboard.webp" aria-label="Enlarge image for Intelligent FinOps" data-es-aria-label="Ampliar imagen de Intelligent FinOps">
+              <img loading="lazy" src="assets/projects/finops-dashboard.webp" width="1182" height="1000" alt="Independent project dashboard showing a synthetic financial scenario." data-es-alt="Panel independiente del proyecto con un escenario financiero sintético.">
+              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
+            </a>
+            <figcaption data-es="Panel propio con estimaciones de ejemplo.">Independent dashboard with illustrative estimates.</figcaption>
+          </figure>
+        </div>
+        <div class="project" id="case-3">
+          <div class="project-copy">
+            <p class="eyebrow">GF-07 &nbsp; / &nbsp; AI Business Automation</p>
+            <h3 data-es="¿Cómo mantener el control de las respuestas comerciales?">How can sales teams review replies before delivery?</h3>
+            <p data-es="Sales Kit v0.2 registra una consulta, prepara una respuesta con plantillas y solicita aprobación humana. La simulación conserva el historial de cada decisión sin enviar mensajes reales.">Sales Kit v0.2 records an inquiry, drafts a template-based reply and requests human approval. This simulation records each decision without sending live messages.</p>
+            <p class="stack">Python · SQLite · Sales Kit v0.2</p>
+            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" data-es-href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver documentación">View documentation</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+          <figure>
+            <a class="zoom" href="assets/projects/sales-report.webp" aria-label="Enlarge image for AI Business Automation" data-es-aria-label="Ampliar imagen de AI Business Automation">
+              <img loading="lazy" src="assets/projects/sales-report.webp" width="1280" height="850" alt="Report from a local Sales Kit simulation." data-es-alt="Informe de una simulación local del Sales Kit.">
+              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
+            </a>
+            <figcaption data-es="Informe de una simulación local.">Report from a local simulation.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section brief" aria-labelledby="sample-title">
+      <div class="wrap">
         <article class="sample-review" id="sample-review" aria-labelledby="sample-title">
           <div class="sample-content">
             <p class="eyebrow" data-es="Informe de decisión · Caso ilustrativo">Decision brief · Illustrative case</p>
-            <h3 id="sample-title" data-es="¿Cuándo conviene añadir capacidad a una API?">When should an API add capacity?</h3>
+            <h2 id="sample-title" data-es="¿Cuándo conviene añadir capacidad a una API?">When should an API add capacity?</h2>
             <p data-es="Una API en Amazon ECS opera con dos tareas y tiene cuatro horas de alta demanda al día. La propuesta es añadir una tercera. Ingeniería debe validar la latencia y finanzas necesita conocer el costo recurrente.">An API on Amazon ECS runs two tasks and sees four hours of peak traffic each day. The team proposes a third task. Engineering needs to validate latency and finance needs the recurring cost.</p>
             <div class="decision-note">
-              <h4 data-es="Recomendación">Recommendation</h4>
+              <h3 data-es="Recomendación">Recommendation</h3>
               <p data-es="Autorizar una prueba en horario punta. Medir la latencia p95 y los errores antes de decidir si se mantiene la capacidad adicional.">Approve a peak-hours trial. Measure p95 latency and errors before deciding whether to keep the extra capacity.</p>
             </div>
             <a class="project-link" href="assets/reports/review-en.html" data-es-href="assets/reports/review-es.html"><span data-es="Leer el informe completo">Read the full decision brief</span><span aria-hidden="true">→</span></a>
+            <a class="download" download href="assets/reports/review-en.md" data-es-href="assets/reports/review-es.md"><span data-es="Descargar Markdown">Download Markdown</span> ↓</a>
           </div>
           <div class="sample-cost">
             <table>
@@ -166,155 +330,90 @@
       </div>
     </section>
 
-    <section class="section projects" id="portafolio">
+    <section class="section principles" id="principles">
       <div class="wrap">
-        <p class="eyebrow" data-es="Ejemplos técnicos">Engineering examples</p>
-        <div class="repo-head">
-          <h2 data-es="Proyectos de referencia">Reference projects</h2>
-          <a href="#repositories"><span data-es="Ver los 9 repositorios">View all 9 repositories</span> ↓</a>
-        </div>
-        <div class="tabs" role="tablist" aria-label="Public projects" data-es-aria-label="Proyectos públicos" hidden>
-          <button id="tab-0" role="tab" type="button" aria-controls="case-0" data-es="Seguridad">Security</button>
-          <button id="tab-1" role="tab" type="button" aria-controls="case-1" data-es="Costos">Costs</button>
-          <button id="tab-2" role="tab" type="button" aria-controls="case-2" data-es="SaaS">SaaS</button>
-          <button id="tab-3" role="tab" type="button" aria-controls="case-3" data-es="Automatización">Automation</button>
-        </div>
-        <article class="project" id="case-0">
-          <div class="project-copy">
-            <p class="eyebrow">Cloud Security &amp; CSPM</p>
-            <h3 data-es="¿Qué riesgo conviene resolver primero?">Which risk should you tackle first?</h3>
-            <p data-es="El panel agrupa hallazgos de seguridad y muestra qué controles cubren cada riesgo. El equipo puede revisar una propuesta de corrección y simularla antes de tocar su entorno.">The dashboard groups security findings and shows which controls cover each risk. Teams can review a proposed fix and simulate it before changing their environment.</p>
-            <p class="stack">Python · React · Terraform</p>
-            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" data-es-href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver en GitHub">View on GitHub</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </div>
-          <figure>
-            <a class="zoom" href="assets/projects/cspm-dashboard.webp" aria-label="Enlarge image for Cloud Security &amp; CSPM" data-es-aria-label="Ampliar imagen de Cloud Security &amp; CSPM">
-              <img loading="lazy" src="assets/projects/cspm-dashboard.webp" width="1250" height="1000" alt="Independent project dashboard with synthetic data." data-es-alt="Panel independiente del proyecto con datos sintéticos.">
-              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
-            </a>
-            <figcaption data-es="Panel propio con datos simulados.">Independent dashboard with simulated data.</figcaption>
-          </figure>
-        </article>
-        <article class="project" id="case-1">
-          <div class="project-copy">
-            <p class="eyebrow">Intelligent FinOps</p>
-            <h3 data-es="¿Cómo cambiaría la factura de AWS?">How would a change affect your AWS bill?</h3>
-            <p data-es="Los escenarios comparan el costo estimado de distintas configuraciones de Terraform. Puedes revisar los supuestos de uso y el cambio propuesto en el código antes de aplicarlo.">Compare estimated costs for alternative Terraform configurations. Inspect usage assumptions and review the proposed code change before applying it.</p>
-            <p class="stack">Python · React · Terraform</p>
-            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" data-es-href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver en GitHub">View on GitHub</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </div>
-          <figure>
-            <a class="zoom" href="assets/projects/finops-dashboard.webp" aria-label="Enlarge image for Intelligent FinOps" data-es-aria-label="Ampliar imagen de Intelligent FinOps">
-              <img loading="lazy" src="assets/projects/finops-dashboard.webp" width="1182" height="1000" alt="Independent project dashboard showing a synthetic financial scenario." data-es-alt="Panel independiente del proyecto con un escenario financiero sintético.">
-              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
-            </a>
-            <figcaption data-es="Panel propio con estimaciones de ejemplo.">Independent dashboard with illustrative estimates.</figcaption>
-          </figure>
-        </article>
-        <article class="project" id="case-2">
-          <div class="project-copy">
-            <p class="eyebrow">Serverless SaaS Architecture</p>
-            <h3 data-es="¿Cómo separar los datos de cada cliente?">How do you isolate tenant data?</h3>
-            <p data-es="Los diagramas muestran cómo autenticar solicitudes, limitar el acceso de cada cliente y recuperar tareas en segundo plano. El diseño queda documentado para guiar la implementación y sus pruebas.">Diagrams show how to authenticate requests, isolate tenant access and recover background jobs. The design documents what to implement and test.</p>
-            <p class="stack">Cognito · Lambda · DynamoDB</p>
-            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" data-es-href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver en GitHub">View on GitHub</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </div>
-          <figure>
-            <a class="zoom" href="assets/projects/serverless-architecture.webp" aria-label="Enlarge image for Serverless SaaS Architecture" data-es-aria-label="Ampliar imagen de Serverless SaaS Architecture">
-              <img loading="lazy" src="assets/projects/serverless-architecture.webp" width="1280" height="820" alt="Reference architecture from the serverless project." data-es-alt="Arquitectura de referencia del proyecto serverless.">
-              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
-            </a>
-            <figcaption data-es="Diseño de referencia previo a la implementación.">Reference design for future implementation.</figcaption>
-          </figure>
-        </article>
-        <article class="project" id="case-3">
-          <div class="project-copy">
-            <p class="eyebrow">AI Business Automation</p>
-            <h3 data-es="¿Cómo mantener el control de las respuestas comerciales?">How can sales teams review replies before delivery?</h3>
-            <p data-es="Sales Kit v0.2 registra una consulta, prepara una respuesta con plantillas y solicita aprobación humana. La simulación conserva el historial de cada decisión sin enviar mensajes reales.">Sales Kit v0.2 records an inquiry, drafts a template-based reply and requests human approval. This simulation records each decision without sending live messages.</p>
-            <p class="stack">Python · SQLite · Sales Kit v0.2</p>
-            <a class="project-link" href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" data-es-href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md" target="_blank" rel="noopener"><span data-es="Ver en GitHub">View on GitHub</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </div>
-          <figure>
-            <a class="zoom" href="assets/projects/sales-report.webp" aria-label="Enlarge image for AI Business Automation" data-es-aria-label="Ampliar imagen de AI Business Automation">
-              <img loading="lazy" src="assets/projects/sales-report.webp" width="1280" height="850" alt="Report from a local Sales Kit simulation." data-es-alt="Informe de una simulación local del Sales Kit.">
-              <span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>
-            </a>
-            <figcaption data-es="Informe de una simulación local.">Report from a local simulation.</figcaption>
-          </figure>
-        </article>
-        <section class="directory" id="repositories" aria-labelledby="repo-heading">
-          <p class="eyebrow">GitHub</p>
-          <div class="repo-head">
-            <h3 id="repo-heading" data-es="9 repositorios">9 repositories</h3>
-            <span data-es="Todos públicos">All public</span>
-          </div>
-          <h4 id="aws-series" data-es="Serie de arquitectura AWS">AWS Architecture Series</h4>
-          <ol aria-labelledby="aws-series">
-            <li>
-              <div><strong>Secure Cloud Foundation</strong><code>aws-secure-cloud-foundation</code></div>
-              <p><span data-es="Define los límites de red, los permisos y la auditoría de una cuenta AWS.">Set network boundaries, define access and record activity in one AWS account.</span><small>HCL · Terraform · IAM</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation" target="_blank" rel="noopener" aria-label="Open aws-secure-cloud-foundation on GitHub" data-es-aria-label="Abrir aws-secure-cloud-foundation en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>DevSecOps Platform</strong><code>aws-devsecops-platform</code></div>
-              <p><span data-es="Aplica los mismos controles de seguridad en cada repositorio antes de desplegar.">Run the same security checks across repositories before releasing changes.</span><small>Python · GitHub Actions · Terraform</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-devsecops-platform" target="_blank" rel="noopener" aria-label="Open aws-devsecops-platform on GitHub" data-es-aria-label="Abrir aws-devsecops-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>Container Platform</strong><code>aws-container-platform</code></div>
-              <p><span data-es="Planifica cómo ejecutar y escalar servicios en contenedores dentro de una red privada.">Plan how to run and scale containerized services on a private network.</span><small>Python · Amazon ECS · Fargate</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-container-platform" target="_blank" rel="noopener" aria-label="Open aws-container-platform on GitHub" data-es-aria-label="Abrir aws-container-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>Serverless SaaS Architecture</strong><code>aws-serverless-saas-platform</code></div>
-              <p><span data-es="Revisa un diseño SaaS para aislar datos por cliente y procesar tareas en segundo plano.">Review a SaaS design that isolates customer data and handles background jobs.</span><small>Python · Lambda · Cognito</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" target="_blank" rel="noopener" aria-label="Open aws-serverless-saas-platform on GitHub" data-es-aria-label="Abrir aws-serverless-saas-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>Cloud Security &amp; CSPM</strong><code>aws-cloud-security-platform</code></div>
-              <p><span data-es="Prioriza hallazgos de seguridad y simula una respuesta con datos de ejemplo.">Prioritize security findings and simulate a response with sample data.</span><small>Python · React · Terraform</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" target="_blank" rel="noopener" aria-label="Open aws-cloud-security-platform on GitHub" data-es-aria-label="Abrir aws-cloud-security-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>Intelligent FinOps</strong><code>aws-intelligent-finops</code></div>
-              <p><span data-es="Compara escenarios de costo y revisa los cambios propuestos antes de aplicarlos.">Compare cost scenarios and inspect proposed changes before applying them.</span><small>Python · React · Terraform</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" target="_blank" rel="noopener" aria-label="Open aws-intelligent-finops on GitHub" data-es-aria-label="Abrir aws-intelligent-finops en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>AI Business Automation</strong><code>aws-ai-business-automation</code></div>
-              <p><span data-es="Sigue una consulta comercial desde su registro hasta la aprobación humana y el envío simulado.">Follow a sales inquiry from first contact to human approval and simulated delivery.</span><small>Python · SQLite · Sales Kit v0.2</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" target="_blank" rel="noopener" aria-label="Open aws-ai-business-automation on GitHub" data-es-aria-label="Abrir aws-ai-business-automation en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-          </ol>
-          <h4 id="profile-site" data-es="Perfil y sitio web">Profile and website</h4>
-          <ul aria-labelledby="profile-site">
-            <li>
-              <div><strong data-es="Perfil de ingeniería">Engineering profile</strong><code>emanuelgm1998-byte</code></div>
-              <p><span data-es="Explora la serie de arquitectura y su documentación bilingüe.">Explore the architecture series and its bilingual documentation.</span><small>Markdown · GitHub</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-            <li>
-              <div><strong>Griffin AWS</strong><code>emanuelgm1998-byte.github.io</code></div>
-              <p><span data-es="Consulta el código fuente y el contenido bilingüe de la web de Griffin AWS.">Review the source code and bilingual content of the Griffin AWS site.</span><small>HTML · CSS · JavaScript</small></p>
-              <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io" target="_blank" rel="noopener" aria-label="Open emanuelgm1998-byte.github.io on GitHub" data-es-aria-label="Abrir emanuelgm1998-byte.github.io en GitHub"><span data-es="Público">Public</span> ↗</a>
-            </li>
-          </ul>
-          <aside class="walkthrough">
-            <p data-es="¿Qué proyecto encaja con tu entorno? Solicita una presentación para revisar la arquitectura y los pasos de implementación.">Which project fits your environment? Request a walkthrough of the architecture and implementation steps.</p>
-            <a class="project-link" href="mailto:emanuelgm1998@gmail.com"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Solicitar presentación">Request a walkthrough</span></a>
-          </aside>
-        </section>
+        <p class="eyebrow" data-es="Principios de ingeniería">Engineering principles</p>
+        <h2 data-es="Qué guía cada decisión">What guides each decision</h2>
+        <dl>
+          <div><dt data-es="Seguridad desde el diseño">Security by design</dt><dd data-es="Identificar quién puede hacer qué antes de conceder acceso.">Map who can do what before granting access.</dd></div>
+          <div><dt data-es="Transparencia de costos">Cost transparency</dt><dd data-es="Explicitar los supuestos y las exclusiones de cada estimación.">Show the assumptions and exclusions behind every estimate.</dd></div>
+          <div><dt data-es="Infraestructura como código">Infrastructure as code</dt><dd data-es="Mantener un historial de cambios que el equipo pueda revisar.">Keep configuration changes traceable and open to review.</dd></div>
+          <div><dt data-es="Supervisión humana">Human oversight</dt><dd data-es="Identificar quién puede aprobar, detener o revertir un cambio.">Name the person who can approve, pause or reverse a change.</dd></div>
+        </dl>
       </div>
     </section>
 
+    <div class="wrap">
+      <section class="section directory" id="repositories" aria-labelledby="repo-heading">
+        <p class="eyebrow">GitHub</p>
+        <div class="repo-head">
+          <h2 id="repo-heading" data-es="9 repositorios">9 repositories</h2>
+          <span data-es="Todos públicos">All public</span>
+        </div>
+        <h3 id="aws-series" data-es="Serie de arquitectura AWS">AWS Architecture Series</h3>
+        <ol aria-labelledby="aws-series">
+          <li>
+            <div><strong>Secure Cloud Foundation</strong><code>aws-secure-cloud-foundation</code></div>
+            <p><span data-es="Define los límites de red, los permisos y la auditoría de una cuenta AWS.">Set network boundaries, define access and record activity in one AWS account.</span><small>HCL · Terraform · IAM</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation" target="_blank" rel="noopener" aria-label="Public · Open aws-secure-cloud-foundation on GitHub" data-es-aria-label="Público · Abrir aws-secure-cloud-foundation en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>DevSecOps Platform</strong><code>aws-devsecops-platform</code></div>
+            <p><span data-es="Aplica los mismos controles de seguridad en cada repositorio antes de desplegar.">Run the same security checks across repositories before releasing changes.</span><small>Python · GitHub Actions · Terraform</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-devsecops-platform" target="_blank" rel="noopener" aria-label="Public · Open aws-devsecops-platform on GitHub" data-es-aria-label="Público · Abrir aws-devsecops-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>Container Platform</strong><code>aws-container-platform</code></div>
+            <p><span data-es="Planifica cómo ejecutar y escalar servicios en contenedores dentro de una red privada.">Plan how to run and scale containerized services on a private network.</span><small>Python · Amazon ECS · Fargate</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-container-platform" target="_blank" rel="noopener" aria-label="Public · Open aws-container-platform on GitHub" data-es-aria-label="Público · Abrir aws-container-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>Serverless SaaS Architecture</strong><code>aws-serverless-saas-platform</code></div>
+            <p><span data-es="Revisa un diseño SaaS para aislar datos por cliente y procesar tareas en segundo plano.">Review a SaaS design that isolates customer data and handles background jobs.</span><small>Python · Lambda · Cognito</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform" target="_blank" rel="noopener" aria-label="Public · Open aws-serverless-saas-platform on GitHub" data-es-aria-label="Público · Abrir aws-serverless-saas-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>Cloud Security &amp; CSPM</strong><code>aws-cloud-security-platform</code></div>
+            <p><span data-es="Prioriza hallazgos de seguridad y simula una respuesta con datos de ejemplo.">Prioritize security findings and simulate a response with sample data.</span><small>Python · React · Terraform</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-cloud-security-platform" target="_blank" rel="noopener" aria-label="Public · Open aws-cloud-security-platform on GitHub" data-es-aria-label="Público · Abrir aws-cloud-security-platform en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>Intelligent FinOps</strong><code>aws-intelligent-finops</code></div>
+            <p><span data-es="Compara escenarios de costo y revisa los cambios propuestos antes de aplicarlos.">Compare cost scenarios and inspect proposed changes before applying them.</span><small>Python · React · Terraform</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-intelligent-finops" target="_blank" rel="noopener" aria-label="Public · Open aws-intelligent-finops on GitHub" data-es-aria-label="Público · Abrir aws-intelligent-finops en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>AI Business Automation</strong><code>aws-ai-business-automation</code></div>
+            <p><span data-es="Sigue una consulta comercial desde su registro hasta la aprobación humana y el envío simulado.">Follow a sales inquiry from first contact to human approval and simulated delivery.</span><small>Python · SQLite · Sales Kit v0.2</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/aws-ai-business-automation" target="_blank" rel="noopener" aria-label="Public · Open aws-ai-business-automation on GitHub" data-es-aria-label="Público · Abrir aws-ai-business-automation en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+        </ol>
+        <h3 id="profile-site" data-es="Perfil y sitio web">Profile and website</h3>
+        <ul aria-labelledby="profile-site">
+          <li>
+            <div><strong data-es="Perfil de ingeniería">Engineering profile</strong><code>emanuelgm1998-byte</code></div>
+            <p><span data-es="Explora la serie de arquitectura y su documentación bilingüe.">Explore the architecture series and its bilingual documentation.</span><small>Markdown · GitHub</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte" target="_blank" rel="noopener" aria-label="Public · Open emanuelgm1998-byte on GitHub" data-es-aria-label="Público · Abrir emanuelgm1998-byte en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+          <li>
+            <div><strong>Griffin AWS</strong><code>emanuelgm1998-byte.github.io</code></div>
+            <p><span data-es="Consulta el código fuente y el contenido bilingüe de la web de Griffin AWS.">Review the source code and bilingual content of the Griffin AWS site.</span><small>HTML · CSS · JavaScript</small></p>
+            <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io" target="_blank" rel="noopener" aria-label="Public · Open emanuelgm1998-byte.github.io on GitHub" data-es-aria-label="Público · Abrir emanuelgm1998-byte.github.io en GitHub"><span data-es="Público">Public</span> ↗</a>
+          </li>
+        </ul>
+        <aside class="walkthrough">
+          <p data-es="¿Qué proyecto encaja con tu entorno? Solicita una presentación para revisar la arquitectura y los pasos de implementación.">Which project fits your environment? Request a walkthrough of the architecture and implementation steps.</p>
+          <a class="project-link" href="mailto:emanuelgm1998@gmail.com"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Solicitar presentación">Request a walkthrough</span></a>
+        </aside>
+      </section>
+    </div>
     <section class="section profile" id="sobre-mi">
       <div class="wrap">
         <div class="profile-grid">
           <div id="formacion">
             <p class="eyebrow" data-es="Tu consultor">Your consultant</p>
             <h2 data-es="Emanuel González Michea">Emanuel González Michea</h2>
-            <p data-es="En Griffin AWS trabajas directamente conmigo desde la primera revisión de arquitectura hasta la entrega. Desde Chile ayudo a equipos de ingeniería a diseñar y operar infraestructura cloud de forma remota.">At Griffin AWS, you work directly with me from the first architecture review to the handover. I help engineering teams design and operate cloud infrastructure remotely from Chile.</p>
+            <p data-es="Desde Chile trabajo de forma remota con equipos de ingeniería. Reviso tu arquitectura, analizamos las alternativas y preparo el informe de decisión.">Based in Chile, I work remotely with engineering teams. I review your architecture, discuss the trade-offs with you and prepare the written recommendation.</p>
             <div class="degree">
               <h3 data-es="Técnico de Nivel Superior en Administración en la Nube">Higher Technical Degree in Cloud Administration</h3>
               <p>Instituto Profesional Providencia · Chile</p>
@@ -372,6 +471,10 @@
         </details>
         </div>
         </div>
+        <div class="trust" id="certificaciones">
+          <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" target="_blank" rel="noopener"><img width="78" height="78" src="assets/certifications/aws-developer-associate.png" alt=""><span>AWS Certified<br>Developer – Associate</span></a>
+          <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce" target="_blank" rel="noopener"><img width="78" height="78" src="assets/certifications/comptia-security-plus.png" alt=""><span>CompTIA<br>Security+ ce</span></a>
+        </div>
       </div>
     </section>
 
@@ -391,7 +494,32 @@
 
   <footer>
     <div class="wrap">
-      <a href="#top" id="toTop" aria-label="Griffin™ — Back to top" data-es-aria-label="Griffin™ — Volver al inicio">Griffin<sup>™</sup></a>
+      <div class="foot-grid">
+        <div>
+          <a href="#top" id="toTop" aria-label="Griffin™ — Back to top" data-es-aria-label="Griffin™ — Volver al inicio">Griffin<sup>™</sup></a>
+          <p data-es="Consultoría independiente AWS · Chile">Independent AWS consulting · Chile</p>
+        </div>
+        <div>
+          <h3 data-es="Servicios">Services</h3>
+          <a href="#especialidades" data-es="Especialidades">Expertise</a>
+          <a href="#approach" data-es="Método">Approach</a>
+          <a href="#sample-review" data-es="Informe de ejemplo">Sample report</a>
+        </div>
+        <div>
+          <h3 data-es="Soluciones">Solutions</h3>
+          <a href="#portafolio" data-es="Arquitecturas">Architectures</a>
+          <a href="#principles" data-es="Principios">Principles</a>
+          <a href="#repositories" data-es="Repositorios">Repositories</a>
+        </div>
+        <div>
+          <h3 data-es="Contacto">Contact</h3>
+          <a href="mailto:emanuelgm1998@gmail.com">emanuelgm1998@gmail.com</a>
+          <a href="#sobre-mi" data-es="Consultor">Consultant</a>
+          <a href="https://github.com/emanuelgm1998-byte">GitHub ↗</a>
+          <a href="https://www.credly.com/users/emanuel-gonzalez.f52e9a04">Credly ↗</a>
+        </div>
+      </div>
+      <div class="legal">© 2026 Griffin™ <a href="#top" data-es="Volver al inicio ↑">Back to top ↑</a></div>
     </div>
   </footer>
 
