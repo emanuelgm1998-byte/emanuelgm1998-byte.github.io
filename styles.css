@@ -280,6 +280,8 @@ details[open] summary::after { content: "−"; }
 .credentials summary span { font-weight: 400; color: var(--slate); }
 .credentials ul { display: grid; gap: 5px; padding: 0 0 24px 20px; font-size: .95rem; color: var(--slate); }
 .credentials li::marker { color: var(--ochre); }
+.credly-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 12px; font-size: .94rem; font-weight: 550; }
+.credly-link:hover, .credly-link span:last-child { color: var(--gold); }
 
 /* Contact */
 .contact { text-align: center; padding-bottom: clamp(42px, 4.6vw, 72px); }
