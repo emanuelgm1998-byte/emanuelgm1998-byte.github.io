@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Griffin AWS | Cloud architecture, security and DevSecOps</title>
-  <meta name="description" content="Independent AWS consulting by Emanuel González Michea. Compare cloud costs, prioritize security fixes and automate deployments.">
+  <title>Griffin AWS | Independent AWS infrastructure reviews</title>
+  <meta name="description" content="Independent review of a proposed AWS change. Give engineering and finance a written comparison of cost, access and release options before deployment.">
   <meta name="author" content="Emanuel González">
   <meta name="theme-color" content="#04080e">
   <link rel="canonical" href="https://emanuelgm1998-byte.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Griffin AWS">
-  <meta property="og:title" content="Griffin AWS | Cloud architecture, security and DevSecOps">
-  <meta property="og:description" content="Independent AWS consulting by Emanuel González Michea. Compare cloud costs, prioritize security fixes and automate deployments.">
+  <meta property="og:title" content="Griffin AWS | Independent AWS infrastructure reviews">
+  <meta property="og:description" content="Independent review of a proposed AWS change. Give engineering and finance a written comparison of cost, access and release options before deployment.">
   <meta property="og:url" content="https://emanuelgm1998-byte.github.io/">
   <meta property="og:image" content="https://emanuelgm1998-byte.github.io/assets/preview.png?v=10">
   <meta property="og:image:width" content="1440">
@@ -20,15 +20,15 @@
   <meta property="og:image:alt" content="Griffin AWS — Independent cloud consulting by Emanuel González Michea">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Griffin AWS | Cloud architecture, security and DevSecOps">
-  <meta name="twitter:description" content="Independent AWS consulting by Emanuel González Michea. Compare cloud costs, prioritize security fixes and automate deployments.">
+  <meta name="twitter:title" content="Griffin AWS | Independent AWS infrastructure reviews">
+  <meta name="twitter:description" content="Independent review of a proposed AWS change. Give engineering and finance a written comparison of cost, access and release options before deployment.">
   <meta name="twitter:image" content="https://emanuelgm1998-byte.github.io/assets/preview.png?v=10">
   <meta name="twitter:image:alt" content="Griffin AWS — Independent cloud consulting by Emanuel González Michea">
 
   <link rel="icon" href="assets/griffin.png">
   <link rel="preload" as="font" type="font/ttf" href="assets/UnifrakturMaguntia-Book.ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=10">
-  <script src="script.js?v=6" defer></script>
+  <link rel="stylesheet" href="styles.css?v=11">
+  <script src="script.js?v=7" defer></script>
 
   <script type="application/ld+json">
   {
@@ -102,11 +102,11 @@
           </div>
           <div class="hero-copy">
             <p class="eyebrow" data-es="Revisión independiente de infraestructura AWS">Independent AWS infrastructure review</p>
-            <h1><span data-es="Antes de aprobar">Before you approve</span> <em data-es="el próximo cambio.">the next AWS change.</em></h1>
-            <p class="tagline" data-es="¿Tu equipo tiene un cambio de Terraform listo para desplegar? Reviso los costos, los permisos y el plan de reversión. Recibes un informe para decidir qué aprobar y qué probar primero.">Have a Terraform change ready to deploy? I review its cost, permissions and rollback plan. You get a written recommendation on what to approve and what to test first.</p>
+            <h1><span data-es="Evalúa tu cambio">Know what you’re</span> <em data-es="antes de desplegar.">approving in AWS.</em></h1>
+            <p class="tagline" data-es="Reviso el cambio que tu equipo propone en Terraform. Ingeniería y finanzas reciben una recomendación escrita con el costo esperado, los permisos que cambian y las pruebas que conviene exigir antes del despliegue.">I review the Terraform change your team plans to ship. Engineering and finance get a written recommendation covering expected cost, changes in access and what to test before release.</p>
             <div class="actions">
-              <a class="btn primary" href="mailto:emanuelgm1998@gmail.com"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Solicitar una revisión">Request a review</span></a>
-              <a class="btn secondary" href="#sample-review"><span data-es="Ver un informe de ejemplo">See a sample review</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+              <a class="btn primary" href="mailto:emanuelgm1998@gmail.com?subject=AWS%20change%20review&amp;body=Proposed%20change%3A%0D%0ADecision%20we%20need%20to%20make%3A%0D%0ATarget%20date%20(if%20known)%3A" data-es-href="mailto:emanuelgm1998@gmail.com?subject=Revisi%C3%B3n%20de%20un%20cambio%20en%20AWS&amp;body=Cambio%20previsto%3A%0D%0ADecisi%C3%B3n%20que%20necesitamos%20tomar%3A%0D%0AFecha%20objetivo%20(si%20est%C3%A1%20definida)%3A"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-es="Consultar por un cambio">Discuss a change</span></a>
+              <a class="btn secondary" href="#sample-review"><span data-es="Ver un caso de ejemplo">See a sample decision</span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
             </div>
           </div>
         </div>
@@ -141,18 +141,26 @@
         </div>
         <article class="sample-review" id="sample-review" aria-labelledby="sample-title">
           <div class="sample-content">
-            <p class="eyebrow" data-es="Informe de ejemplo · Escenario simulado">Sample review · Illustrative scenario</p>
-            <h3 id="sample-title" data-es="¿Hace falta otra tarea de ECS todo el mes?">Does this API need a third ECS task all month?</h3>
-            <p data-es="La API funciona con dos tareas y el tráfico sube durante cuatro horas al día. Antes de pagar capacidad permanente, conviene probar si una tercera tarea durante ese pico cumple el objetivo de latencia.">The API runs on two tasks and traffic peaks for four hours a day. Before paying for permanent capacity, test whether a third task during the peak meets the latency target.</p>
-            <a class="project-link" href="assets/reports/review-en.md" data-es-href="assets/reports/review-es.md" download><span data-es="Descargar el informe de ejemplo (Markdown)">Download the sample report (Markdown)</span> ↓</a>
+            <p class="eyebrow" data-es="Informe de decisión · Caso ilustrativo">Decision brief · Illustrative case</p>
+            <h3 id="sample-title" data-es="¿Cuándo conviene añadir capacidad a una API?">When should an API add capacity?</h3>
+            <p data-es="Una API en Amazon ECS opera con dos tareas y tiene cuatro horas de alta demanda al día. La propuesta es añadir una tercera. Ingeniería debe validar la latencia y finanzas necesita conocer el costo recurrente.">An API on Amazon ECS runs two tasks and sees four hours of peak traffic each day. The team proposes a third task. Engineering needs to validate latency and finance needs the recurring cost.</p>
+            <div class="decision-note">
+              <h4 data-es="Recomendación">Recommendation</h4>
+              <p data-es="Autorizar una prueba en horario punta. Medir la latencia p95 y los errores antes de decidir si se mantiene la capacidad adicional.">Approve a peak-hours trial. Measure p95 latency and errors before deciding whether to keep the extra capacity.</p>
+            </div>
+            <a class="project-link" href="assets/reports/review-en.html" data-es-href="assets/reports/review-es.html"><span data-es="Leer el informe completo">Read the full decision brief</span><span aria-hidden="true">→</span></a>
           </div>
           <div class="sample-cost">
-            <h4 data-es="Costo adicional estimado al mes">Estimated additional monthly cost</h4>
-            <dl>
-              <div><dt data-es="Tercera tarea en horario punta">Third task at peak hours</dt><dd>+USD 6</dd></div>
-              <div><dt data-es="Tercera tarea todo el mes">Third task around the clock</dt><dd>+USD 36</dd></div>
-            </dl>
-            <p data-es="Solo cómputo. Mes de 30 días y tarifa ficticia de USD 0,05 por hora de tarea.">Compute only. Assumes 30 days and an illustrative rate of USD 0.05 per task-hour.</p>
+            <table>
+              <caption data-es="Costo mensual de cómputo">Monthly compute cost</caption>
+              <thead><tr><th scope="col" data-es="Opción">Option</th><th scope="col" data-es="Total">Total</th><th scope="col" data-es="Diferencia">Change</th></tr></thead>
+              <tbody>
+                <tr><th scope="row" data-es="Dos tareas actuales">Two existing tasks</th><td>$72</td><td data-es="Base">Baseline</td></tr>
+                <tr class="trial"><th scope="row" data-es="Tercera en horario punta">Third task at peak</th><td>$78</td><td>+$6</td></tr>
+                <tr><th scope="row" data-es="Tercera todo el mes">Third task all month</th><td>$108</td><td>+$36</td></tr>
+              </tbody>
+            </table>
+            <p data-es="Modelo en USD para 30 días, con una tarifa ficticia de USD 0,05 por hora de tarea.">In USD for a 30-day month, using an illustrative rate of $0.05 per task-hour.</p>
           </div>
         </article>
       </div>
@@ -370,10 +378,10 @@
     <section class="section contact" id="contacto">
       <div class="wrap">
         <p class="eyebrow" data-es="Contacto">Get in touch</p>
-        <h2 data-es="¿Qué cambio necesitas aprobar?">What change are you considering?</h2>
-        <p data-es="Escríbeme qué quieres cambiar y qué te preocupa. Para empezar basta una descripción, sin credenciales ni archivos sensibles. Te responderé con el alcance propuesto para que decidas si avanzamos.">Email me the change you have in mind and your main concern. A short description is enough to start. Keep credentials and sensitive files out of the email. I’ll reply with a proposed scope for you to consider.</p>
+        <h2 data-es="¿Qué decisión tiene pendiente tu equipo?">What decision is your team facing?</h2>
+        <p data-es="Cuéntame qué cambio proponen, qué necesitan decidir y si hay una fecha objetivo. Te responderé con el alcance de la revisión y el informe que recibiría tu equipo. Para esta primera consulta basta una descripción.">Tell me what is changing, what your team needs to decide and whether there is a target date. I’ll reply with a proposed scope and the deliverable your team can expect. A short description is enough to start.</p>
         <div class="mail">
-          <a href="mailto:emanuelgm1998@gmail.com" id="email">emanuelgm1998@gmail.com</a>
+          <a href="mailto:emanuelgm1998@gmail.com?subject=AWS%20change%20review&amp;body=Proposed%20change%3A%0D%0ADecision%20we%20need%20to%20make%3A%0D%0ATarget%20date%20(if%20known)%3A" data-es-href="mailto:emanuelgm1998@gmail.com?subject=Revisi%C3%B3n%20de%20un%20cambio%20en%20AWS&amp;body=Cambio%20previsto%3A%0D%0ADecisi%C3%B3n%20que%20necesitamos%20tomar%3A%0D%0AFecha%20objetivo%20(si%20est%C3%A1%20definida)%3A" id="email">emanuelgm1998@gmail.com</a>
           <button type="button" id="copy" hidden><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></svg><span data-es="Copiar correo">Copy email</span></button>
         </div>
         <span id="feedback" role="status"></span>

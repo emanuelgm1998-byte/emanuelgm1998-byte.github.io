@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An illustrative AWS capacity decision with a monthly cost comparison, acceptance criteria and a rollback path.">
+  <title>Should an API add capacity at peak hours? | Griffin AWS</title>
+  <link rel="stylesheet" href="review.css">
+  <link rel="alternate" hreflang="en" href="review-en.html">
+  <link rel="alternate" hreflang="es" href="review-es.html">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <span class="wordmark" aria-label="Griffin">Griffin<sup aria-hidden="true">™</sup></span>
+      <nav class="utility" aria-label="Report navigation">
+        <a href="/#sample-review">Back to review overview</a>
+        <a href="review-es.html" lang="es" hreflang="es">Español</a>
+      </nav>
+    </header>
+    <main>
+      <header>
+        <p class="kicker">Infrastructure change review · Sample report</p>
+        <h1>Should an API add capacity at peak hours?</h1>
+        <p class="scope">An engineering lead is deciding whether a predictable four-hour traffic peak justifies an extra Amazon ECS task. The workload, rate and latency target are fictional.</p>
+      </header>
+      <section class="decision" aria-labelledby="decision">
+        <h2 id="decision">Approve a staging test</h2>
+        <p>Test a third task during the peak. The scheduled option adds an estimated USD 6 per month. Keep production at two tasks while the platform engineer tests the impact on response times.</p>
+      </section>
+      <section aria-labelledby="cost">
+        <h2 id="cost">Monthly cost of the three options</h2>
+        <p>Two tasks run around the clock. The model uses a 30-day month and a fictional rate of USD 0.05 per task-hour.</p>
+        <figure>
+          <table aria-labelledby="cost" aria-describedby="cost-note">
+            <thead>
+              <tr><th scope="col">Capacity option</th><th scope="col">Task-hours</th><th scope="col">Compute (USD)</th><th scope="col">Increase (USD)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Two tasks continuously</th><td>1,440</td><td>72</td><td>0</td></tr>
+              <tr class="choice"><th scope="row">Third task for four hours a day</th><td>1,560</td><td>78</td><td>+6</td></tr>
+              <tr><th scope="row">Three tasks continuously</th><td>2,160</td><td>108</td><td>+36</td></tr>
+            </tbody>
+          </table>
+          <figcaption id="cost-note">Compute only. Network traffic, logging, load balancing, taxes and discounts are excluded. For a live estimate, use the applicable region, operating system, CPU and memory rates.</figcaption>
+        </figure>
+      </section>
+      <section aria-labelledby="evidence">
+        <h2 id="evidence">Evidence required for a pilot</h2>
+        <ol class="steps">
+          <li><strong>Platform engineer.</strong> Replay the peak in staging with two tasks, then three. Use the same image, dataset and request rate. Check the service role and security groups for unintended changes.</li>
+          <li><strong>Acceptance criteria.</strong> Record both runs. The third task must be healthy before the peak, 95th-percentile latency must stay below 300 ms throughout the peak and the error rate must stay at or below the two-task baseline.</li>
+        </ol>
+      </section>
+      <section aria-labelledby="approval">
+        <h2 id="approval">Approval and rollback</h2>
+        <p>The service owner reviews the test records and cost comparison. If the criteria are met, the owner can authorize a scheduled pilot and compare billed usage with the estimate. A failed test triggers a return to two tasks and the previous staging schedule. Production rollout requires separate approval.</p>
+      </section>
+    </main>
+    <footer>
+      <div><strong>Emanuel González Michea</strong><a href="mailto:emanuelgm1998@gmail.com">emanuelgm1998@gmail.com</a></div>
+      <a class="source" href="review-en.md" download>Download Markdown</a>
+    </footer>
+  </div>
+</body>
+</html>

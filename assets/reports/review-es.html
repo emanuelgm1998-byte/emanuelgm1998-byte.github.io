@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ejemplo de una decisión de capacidad en AWS con una comparación de costos, criterios de aceptación y un plan de reversión.">
+  <title>¿Conviene ampliar la capacidad de una API en hora punta? | Griffin AWS</title>
+  <link rel="stylesheet" href="review.css">
+  <link rel="alternate" hreflang="en" href="review-en.html">
+  <link rel="alternate" hreflang="es" href="review-es.html">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <span class="wordmark" aria-label="Griffin">Griffin<sup aria-hidden="true">™</sup></span>
+      <nav class="utility" aria-label="Navegación del informe">
+        <a href="/#sample-review">Volver al resumen</a>
+        <a href="review-en.html" lang="en" hreflang="en">English</a>
+      </nav>
+    </header>
+    <main>
+      <header>
+        <p class="kicker">Revisión de infraestructura · Informe de muestra</p>
+        <h1>¿Conviene ampliar la capacidad de una API en hora punta?</h1>
+        <p class="scope">El responsable de ingeniería evalúa si un aumento predecible del tráfico durante cuatro horas justifica una tarea adicional de Amazon ECS. La carga, la tarifa y el objetivo de latencia son ficticios.</p>
+      </header>
+      <section class="decision" aria-labelledby="decision">
+        <h2 id="decision">Aprobar una prueba en preproducción</h2>
+        <p>Probar una tercera tarea en hora punta. Programarla añade un costo estimado de USD 6 al mes. Producción seguirá con dos tareas mientras el responsable de plataforma mide el efecto en los tiempos de respuesta.</p>
+      </section>
+      <section aria-labelledby="cost">
+        <h2 id="cost">Costo mensual de las tres opciones</h2>
+        <p>Dos tareas funcionan las 24 horas. El cálculo supone un mes de 30 días y una tarifa ficticia de USD 0,05 por hora de tarea.</p>
+        <figure>
+          <table aria-labelledby="cost" aria-describedby="cost-note">
+            <thead>
+              <tr><th scope="col">Opción de capacidad</th><th scope="col">Horas de tarea</th><th scope="col">Cómputo (USD)</th><th scope="col">Aumento (USD)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Dos tareas continuas</th><td>1.440</td><td>72</td><td>0</td></tr>
+              <tr class="choice"><th scope="row">Tercera tarea cuatro horas al día</th><td>1.560</td><td>78</td><td>+6</td></tr>
+              <tr><th scope="row">Tres tareas continuas</th><td>2.160</td><td>108</td><td>+36</td></tr>
+            </tbody>
+          </table>
+          <figcaption id="cost-note">Solo cómputo. Se excluyen tráfico de red, registros, balanceo de carga, impuestos y descuentos. Para estimar un costo real, usa las tarifas de la región, el sistema operativo, la CPU y la memoria de la aplicación.</figcaption>
+        </figure>
+      </section>
+      <section aria-labelledby="evidence">
+        <h2 id="evidence">Evidencia para autorizar el piloto</h2>
+        <ol class="steps">
+          <li><strong>Responsable de plataforma.</strong> Reproducir el pico en preproducción con dos tareas y después con tres, con la misma imagen, los mismos datos y la misma tasa de solicitudes. Revisar el rol del servicio y los grupos de seguridad para detectar cambios imprevistos.</li>
+          <li><strong>Criterios de aceptación.</strong> Registrar ambas pruebas. La tercera tarea debe estar disponible antes del pico, la latencia del percentil 95 debe mantenerse por debajo de 300 ms durante toda la franja y la tasa de errores debe ser igual o inferior a la de la prueba con dos tareas.</li>
+        </ol>
+      </section>
+      <section aria-labelledby="approval">
+        <h2 id="approval">Aprobación y reversión</h2>
+        <p>El responsable del servicio revisa ambas pruebas y la comparación de costos. Si se cumplen los criterios, puede autorizar un piloto programado y contrastar el consumo facturado con la estimación. Si falla la prueba, se restauran las dos tareas y el horario anterior en preproducción. El cambio en producción requiere aprobación por separado.</p>
+      </section>
+    </main>
+    <footer>
+      <div><strong>Emanuel González Michea</strong><a href="mailto:emanuelgm1998@gmail.com">emanuelgm1998@gmail.com</a></div>
+      <a class="source" href="review-es.md" download>Descargar Markdown</a>
+    </footer>
+  </div>
+</body>
+</html>
