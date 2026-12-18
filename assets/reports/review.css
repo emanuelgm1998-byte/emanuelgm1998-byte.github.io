@@ -41,6 +41,9 @@ a:focus-visible { outline: 3px solid #b77f1e; outline-offset: 4px; }
 }
 .masthead, .utility, footer { display: flex; align-items: center; }
 .masthead { justify-content: space-between; gap: 22px; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+.masthead-right { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 10px 20px; }
+.aws-seal { display: inline-flex; align-items: center; flex: none; }
+.aws-seal img { display: block; width: auto; height: 30px; }
 .utility { flex-wrap: wrap; justify-content: end; gap: 8px 20px; font-size: .88rem; }
 .wordmark { display: inline-flex; align-items: center; font: 400 2.25rem/.98 UnifrakturMaguntia, Georgia, serif; color: #71531d; }
 .wordmark img { margin-right: 10px; }
@@ -98,6 +101,8 @@ footer strong { display: block; color: var(--ink); }
   .print-site { display: inline; order: 1; }
   .choice, .decision { print-color-adjust: exact; }
   .utility, footer .source { display: none; }
+  .masthead-right { gap: 0; }
+  .aws-seal img { height: 27px; }
   .wordmark { font-size: 22pt; }
   main { margin-top: 12px; }
   .kicker { font-size: 8pt; }
